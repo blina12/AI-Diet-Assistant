@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Large datasets
+data/RAW_recipes.csv
+data/recipes_cleaned.csv
+data/recipe_features.npz
+
+# Generated models
+*.pkl
+
+# IDE settings
+.vscode/
+
+# Temporary files
+*.log
