@@ -1,0 +1,2711 @@
+cooking_time,busy_days,routine_predictability,meal_prep_preference,cooking_experience,plan
+15,6,1,1,1,Quick & Easy
+80,0,2,0,0,Flexible Lifestyle
+50,7,2,2,2,Smart Meal Prep
+75,4,0,2,1,Smart Meal Prep
+50,2,0,2,2,Home Cooking
+60,3,2,1,1,Flexible Lifestyle
+45,1,0,1,2,Home Cooking
+15,6,2,0,1,Quick & Easy
+20,6,2,1,0,Quick & Easy
+90,3,2,2,2,Flexible Lifestyle
+70,1,1,1,1,Home Cooking
+10,4,0,2,2,Quick & Easy
+85,5,1,2,1,Smart Meal Prep
+35,7,1,0,1,Quick & Easy
+75,1,1,0,2,Home Cooking
+50,2,0,1,2,Home Cooking
+85,3,0,2,1,Home Cooking
+65,0,0,2,2,Home Cooking
+45,6,2,1,2,Flexible Lifestyle
+30,1,2,1,0,Flexible Lifestyle
+80,1,2,0,2,Flexible Lifestyle
+75,6,1,1,2,Home Cooking
+30,6,1,1,1,Smart Meal Prep
+55,0,0,0,0,Home Cooking
+45,5,1,1,2,Home Cooking
+55,0,2,1,1,Flexible Lifestyle
+55,4,0,1,2,Home Cooking
+35,4,0,1,1,Smart Meal Prep
+90,1,0,1,2,Home Cooking
+80,0,0,2,0,Home Cooking
+80,2,2,0,1,Flexible Lifestyle
+65,1,1,1,2,Home Cooking
+90,5,1,1,1,Home Cooking
+75,2,0,1,0,Home Cooking
+15,0,2,2,2,Quick & Easy
+45,5,0,2,1,Smart Meal Prep
+85,1,1,2,1,Home Cooking
+45,1,1,0,0,Home Cooking
+65,5,1,1,2,Home Cooking
+15,2,0,1,2,Quick & Easy
+40,7,1,2,1,Smart Meal Prep
+30,6,2,0,2,Flexible Lifestyle
+30,5,2,1,2,Flexible Lifestyle
+30,0,0,1,2,Home Cooking
+20,3,2,0,2,Quick & Easy
+35,6,1,1,0,Smart Meal Prep
+45,6,0,2,1,Smart Meal Prep
+70,5,1,0,1,Quick & Easy
+20,4,0,1,1,Quick & Easy
+15,6,1,2,0,Quick & Easy
+25,3,0,0,1,Flexible Lifestyle
+20,5,0,0,1,Quick & Easy
+75,1,0,2,2,Home Cooking
+55,3,1,1,1,Home Cooking
+35,0,0,2,1,Home Cooking
+50,3,2,0,0,Flexible Lifestyle
+30,3,2,1,1,Flexible Lifestyle
+85,1,1,1,1,Home Cooking
+75,2,2,0,1,Flexible Lifestyle
+50,6,1,0,0,Quick & Easy
+40,6,0,2,1,Smart Meal Prep
+20,2,1,0,0,Quick & Easy
+65,5,0,0,0,Quick & Easy
+65,5,2,2,2,Smart Meal Prep
+35,0,1,2,2,Home Cooking
+25,1,0,0,1,Flexible Lifestyle
+55,2,0,2,1,Home Cooking
+75,7,0,0,2,Quick & Easy
+60,2,1,1,2,Home Cooking
+30,7,2,0,0,Flexible Lifestyle
+55,0,0,1,2,Home Cooking
+90,1,2,0,2,Flexible Lifestyle
+80,7,0,2,0,Smart Meal Prep
+50,3,0,0,2,Home Cooking
+35,5,1,1,2,Smart Meal Prep
+15,5,2,1,0,Quick & Easy
+10,7,2,0,0,Quick & Easy
+20,0,2,2,0,Quick & Easy
+70,1,1,1,2,Home Cooking
+80,0,0,0,0,Home Cooking
+90,6,0,2,1,Smart Meal Prep
+50,3,0,2,0,Smart Meal Prep
+20,1,0,0,0,Quick & Easy
+65,7,0,0,1,Quick & Easy
+85,5,2,1,1,Flexible Lifestyle
+25,6,2,0,2,Flexible Lifestyle
+15,5,2,0,1,Quick & Easy
+20,4,2,0,1,Quick & Easy
+90,2,0,1,1,Home Cooking
+65,2,2,1,0,Flexible Lifestyle
+90,7,1,0,1,Quick & Easy
+55,1,1,2,0,Home Cooking
+70,1,2,1,0,Flexible Lifestyle
+90,1,1,0,2,Home Cooking
+70,6,1,1,1,Home Cooking
+75,6,0,1,0,Smart Meal Prep
+30,6,0,2,1,Smart Meal Prep
+25,2,1,2,1,Flexible Lifestyle
+85,6,2,1,0,Flexible Lifestyle
+45,0,1,2,1,Home Cooking
+15,5,2,2,0,Quick & Easy
+45,4,0,0,0,Flexible Lifestyle
+90,5,2,2,2,Smart Meal Prep
+15,7,0,1,1,Quick & Easy
+40,1,0,2,0,Home Cooking
+35,7,0,2,2,Smart Meal Prep
+60,1,0,0,1,Home Cooking
+20,3,0,1,0,Quick & Easy
+70,0,0,0,2,Home Cooking
+10,3,1,1,2,Quick & Easy
+75,3,2,0,2,Flexible Lifestyle
+50,5,2,2,2,Smart Meal Prep
+55,0,1,0,2,Home Cooking
+30,1,0,1,1,Home Cooking
+90,3,0,0,0,Flexible Lifestyle
+40,7,1,2,0,Smart Meal Prep
+15,6,0,0,1,Quick & Easy
+85,5,0,2,2,Smart Meal Prep
+75,7,0,2,0,Smart Meal Prep
+75,4,2,1,1,Flexible Lifestyle
+60,6,2,0,2,Flexible Lifestyle
+55,2,1,2,2,Home Cooking
+80,3,2,1,2,Flexible Lifestyle
+60,1,0,0,0,Home Cooking
+45,3,0,1,1,Home Cooking
+25,2,1,1,1,Flexible Lifestyle
+70,2,1,1,0,Home Cooking
+65,1,0,2,2,Home Cooking
+65,7,2,1,2,Flexible Lifestyle
+35,3,1,2,2,Smart Meal Prep
+50,5,0,2,1,Smart Meal Prep
+55,6,1,0,0,Quick & Easy
+25,5,0,0,1,Quick & Easy
+65,4,2,2,0,Smart Meal Prep
+90,4,1,0,1,Home Cooking
+70,4,0,1,2,Home Cooking
+70,1,2,2,0,Flexible Lifestyle
+75,3,1,1,2,Home Cooking
+90,6,2,2,0,Smart Meal Prep
+30,5,1,0,0,Quick & Easy
+50,4,0,0,0,Flexible Lifestyle
+55,0,1,1,1,Home Cooking
+65,4,2,2,2,Smart Meal Prep
+75,4,1,0,1,Home Cooking
+20,7,2,0,2,Quick & Easy
+15,5,0,1,1,Quick & Easy
+70,3,2,2,0,Flexible Lifestyle
+65,5,1,2,2,Smart Meal Prep
+75,6,1,0,2,Quick & Easy
+40,4,0,0,0,Flexible Lifestyle
+90,1,0,2,1,Home Cooking
+45,5,1,0,2,Quick & Easy
+20,4,2,2,1,Quick & Easy
+65,7,0,2,2,Smart Meal Prep
+90,3,0,0,2,Home Cooking
+80,5,0,0,1,Quick & Easy
+60,0,2,1,0,Flexible Lifestyle
+15,3,2,2,1,Quick & Easy
+10,2,1,2,2,Quick & Easy
+75,4,0,1,2,Home Cooking
+10,7,2,0,2,Quick & Easy
+80,0,0,1,2,Home Cooking
+10,5,0,1,1,Quick & Easy
+30,1,1,0,2,Home Cooking
+75,6,0,0,2,Quick & Easy
+30,5,2,0,0,Flexible Lifestyle
+10,1,0,2,1,Quick & Easy
+90,6,2,0,0,Flexible Lifestyle
+80,1,0,2,2,Home Cooking
+90,7,0,2,2,Smart Meal Prep
+65,6,2,1,0,Flexible Lifestyle
+45,1,0,0,2,Home Cooking
+50,4,2,1,1,Flexible Lifestyle
+15,6,1,0,2,Quick & Easy
+70,0,0,0,0,Home Cooking
+15,5,1,2,2,Quick & Easy
+60,4,0,0,1,Home Cooking
+10,0,0,2,1,Quick & Easy
+70,3,0,1,0,Smart Meal Prep
+75,1,1,2,1,Home Cooking
+45,4,2,0,1,Flexible Lifestyle
+80,4,1,0,0,Flexible Lifestyle
+90,4,0,1,1,Home Cooking
+55,5,0,1,1,Home Cooking
+85,1,0,1,1,Home Cooking
+65,3,2,1,0,Flexible Lifestyle
+20,7,0,2,0,Quick & Easy
+15,2,1,1,2,Quick & Easy
+60,3,1,2,1,Home Cooking
+60,4,0,2,0,Smart Meal Prep
+35,3,1,1,0,Smart Meal Prep
+25,0,1,1,1,Flexible Lifestyle
+60,5,1,1,1,Home Cooking
+65,4,0,0,2,Home Cooking
+60,4,1,2,1,Smart Meal Prep
+75,5,1,2,0,Smart Meal Prep
+85,6,1,2,1,Smart Meal Prep
+30,6,0,0,1,Quick & Easy
+80,3,1,0,0,Flexible Lifestyle
+10,0,2,2,2,Quick & Easy
+10,0,0,1,1,Quick & Easy
+50,1,2,0,0,Flexible Lifestyle
+70,7,0,1,2,Home Cooking
+70,6,1,1,2,Home Cooking
+20,1,1,2,0,Quick & Easy
+50,2,1,2,0,Home Cooking
+90,3,2,1,0,Flexible Lifestyle
+75,5,0,2,2,Smart Meal Prep
+40,7,1,1,0,Smart Meal Prep
+65,1,2,1,1,Flexible Lifestyle
+20,5,0,1,2,Quick & Easy
+85,7,2,1,0,Flexible Lifestyle
+80,6,2,1,0,Flexible Lifestyle
+50,3,2,1,0,Flexible Lifestyle
+25,1,2,2,0,Flexible Lifestyle
+50,7,1,2,1,Smart Meal Prep
+10,0,0,0,2,Quick & Easy
+80,6,1,1,1,Home Cooking
+40,5,2,2,1,Smart Meal Prep
+10,5,1,2,1,Quick & Easy
+80,2,2,2,0,Flexible Lifestyle
+50,4,2,2,2,Smart Meal Prep
+40,4,1,2,0,Smart Meal Prep
+55,3,2,1,1,Flexible Lifestyle
+15,0,1,2,2,Quick & Easy
+60,5,1,0,0,Quick & Easy
+35,2,0,0,0,Home Cooking
+60,7,2,1,1,Flexible Lifestyle
+35,1,1,1,0,Home Cooking
+45,2,0,2,1,Home Cooking
+60,5,2,2,1,Smart Meal Prep
+80,3,2,2,1,Flexible Lifestyle
+85,4,2,0,2,Flexible Lifestyle
+60,6,1,2,0,Smart Meal Prep
+15,4,2,2,1,Quick & Easy
+65,4,2,1,1,Flexible Lifestyle
+90,0,2,0,0,Flexible Lifestyle
+75,5,2,2,1,Smart Meal Prep
+35,0,0,0,0,Home Cooking
+50,6,2,1,2,Flexible Lifestyle
+90,6,1,0,2,Quick & Easy
+30,3,0,2,1,Smart Meal Prep
+15,1,1,1,2,Quick & Easy
+30,7,1,2,0,Smart Meal Prep
+10,0,1,2,0,Quick & Easy
+40,0,2,2,2,Flexible Lifestyle
+70,5,2,0,2,Flexible Lifestyle
+70,5,1,2,1,Smart Meal Prep
+10,7,0,0,1,Quick & Easy
+25,6,1,0,2,Quick & Easy
+50,2,2,1,0,Flexible Lifestyle
+70,3,2,2,1,Flexible Lifestyle
+65,2,0,1,2,Home Cooking
+50,2,2,2,2,Flexible Lifestyle
+35,5,1,1,1,Smart Meal Prep
+15,2,1,2,2,Quick & Easy
+25,5,0,2,1,Smart Meal Prep
+45,5,1,2,1,Smart Meal Prep
+90,5,0,2,1,Smart Meal Prep
+55,1,0,1,0,Home Cooking
+90,6,2,2,1,Smart Meal Prep
+15,3,1,2,0,Quick & Easy
+50,2,0,0,1,Home Cooking
+15,0,1,0,1,Quick & Easy
+10,2,1,2,1,Quick & Easy
+80,2,1,1,2,Home Cooking
+90,7,2,1,1,Flexible Lifestyle
+90,2,1,2,1,Home Cooking
+25,4,0,2,2,Smart Meal Prep
+35,4,2,2,0,Smart Meal Prep
+60,4,1,0,0,Flexible Lifestyle
+80,1,0,0,0,Home Cooking
+20,2,2,0,0,Quick & Easy
+15,4,0,2,1,Quick & Easy
+75,5,1,2,1,Smart Meal Prep
+90,7,1,2,0,Smart Meal Prep
+75,5,2,0,2,Flexible Lifestyle
+45,1,0,1,0,Home Cooking
+15,3,1,0,2,Quick & Easy
+75,4,2,1,0,Flexible Lifestyle
+10,7,2,2,0,Quick & Easy
+30,0,0,0,1,Home Cooking
+15,7,1,0,1,Quick & Easy
+75,2,0,0,2,Home Cooking
+15,5,1,2,0,Quick & Easy
+85,5,1,0,2,Quick & Easy
+35,3,1,0,1,Flexible Lifestyle
+20,0,0,0,1,Quick & Easy
+80,1,0,0,1,Home Cooking
+30,3,0,0,1,Flexible Lifestyle
+45,4,2,1,2,Flexible Lifestyle
+55,2,0,0,1,Home Cooking
+30,7,1,2,2,Smart Meal Prep
+35,1,2,0,0,Flexible Lifestyle
+85,3,0,1,1,Home Cooking
+10,2,0,0,2,Quick & Easy
+15,0,2,0,2,Quick & Easy
+50,1,0,1,0,Home Cooking
+60,5,2,1,0,Flexible Lifestyle
+20,7,2,2,2,Quick & Easy
+30,2,0,2,1,Home Cooking
+45,7,1,2,2,Smart Meal Prep
+15,2,2,2,0,Quick & Easy
+35,4,2,0,1,Flexible Lifestyle
+35,1,1,1,1,Home Cooking
+35,6,0,2,0,Smart Meal Prep
+70,2,1,0,2,Home Cooking
+20,5,2,2,2,Quick & Easy
+35,5,2,0,0,Flexible Lifestyle
+85,1,1,0,0,Home Cooking
+75,1,2,2,0,Flexible Lifestyle
+20,6,1,0,2,Quick & Easy
+30,0,2,0,1,Flexible Lifestyle
+90,4,1,1,0,Smart Meal Prep
+55,7,0,2,1,Smart Meal Prep
+55,1,1,0,0,Home Cooking
+70,0,1,1,0,Home Cooking
+35,2,1,2,2,Home Cooking
+25,0,0,1,0,Flexible Lifestyle
+25,6,2,2,0,Smart Meal Prep
+60,4,0,1,1,Home Cooking
+40,6,2,1,2,Flexible Lifestyle
+70,4,0,2,2,Smart Meal Prep
+90,1,1,2,1,Home Cooking
+90,0,0,2,1,Home Cooking
+50,3,1,2,0,Smart Meal Prep
+75,7,1,1,0,Smart Meal Prep
+65,3,0,1,2,Home Cooking
+30,1,2,0,2,Flexible Lifestyle
+80,7,2,0,0,Flexible Lifestyle
+35,3,2,2,1,Flexible Lifestyle
+80,5,1,1,1,Home Cooking
+15,5,1,2,1,Quick & Easy
+75,7,2,2,2,Smart Meal Prep
+75,4,0,0,0,Flexible Lifestyle
+45,5,1,0,0,Quick & Easy
+90,7,1,2,2,Smart Meal Prep
+85,7,1,1,1,Home Cooking
+35,2,1,1,1,Home Cooking
+40,3,0,1,1,Home Cooking
+85,4,1,0,0,Flexible Lifestyle
+35,3,1,1,2,Smart Meal Prep
+20,2,0,0,2,Quick & Easy
+10,2,0,2,2,Quick & Easy
+30,1,0,1,2,Home Cooking
+55,7,1,0,1,Quick & Easy
+25,7,0,1,1,Smart Meal Prep
+10,3,1,0,0,Quick & Easy
+10,0,1,0,2,Quick & Easy
+15,1,0,0,0,Quick & Easy
+35,6,0,2,2,Smart Meal Prep
+85,0,2,1,2,Flexible Lifestyle
+40,7,1,0,1,Quick & Easy
+20,7,0,0,1,Quick & Easy
+45,0,2,2,2,Flexible Lifestyle
+60,3,1,1,0,Smart Meal Prep
+15,2,1,0,0,Quick & Easy
+70,2,2,1,2,Flexible Lifestyle
+40,0,2,0,2,Flexible Lifestyle
+10,1,1,2,1,Quick & Easy
+20,1,2,2,0,Quick & Easy
+40,2,0,2,1,Home Cooking
+25,5,1,0,1,Quick & Easy
+80,4,2,2,1,Smart Meal Prep
+55,4,2,0,0,Flexible Lifestyle
+30,2,0,0,2,Home Cooking
+15,7,0,2,0,Quick & Easy
+50,2,1,1,1,Home Cooking
+40,4,2,1,1,Flexible Lifestyle
+15,3,2,2,0,Quick & Easy
+20,2,1,2,0,Quick & Easy
+20,2,2,0,1,Quick & Easy
+20,1,2,0,0,Quick & Easy
+85,4,0,1,2,Home Cooking
+40,4,1,1,0,Smart Meal Prep
+80,7,0,2,2,Smart Meal Prep
+70,2,1,2,0,Home Cooking
+80,7,2,1,1,Flexible Lifestyle
+10,7,1,0,2,Quick & Easy
+65,4,0,2,1,Smart Meal Prep
+55,3,0,1,2,Home Cooking
+10,4,2,0,0,Quick & Easy
+80,0,1,1,2,Home Cooking
+20,3,0,2,1,Quick & Easy
+50,3,0,2,1,Home Cooking
+35,5,1,1,0,Smart Meal Prep
+55,1,0,2,2,Home Cooking
+80,4,0,2,1,Smart Meal Prep
+30,7,2,2,0,Smart Meal Prep
+90,3,1,2,1,Home Cooking
+20,2,1,2,2,Quick & Easy
+40,5,2,1,1,Flexible Lifestyle
+85,4,0,2,1,Smart Meal Prep
+50,5,2,0,1,Flexible Lifestyle
+25,5,1,1,2,Smart Meal Prep
+40,3,1,0,0,Flexible Lifestyle
+65,5,1,0,0,Quick & Easy
+85,2,2,0,0,Flexible Lifestyle
+75,7,2,2,0,Smart Meal Prep
+85,5,0,0,2,Quick & Easy
+30,6,0,0,0,Quick & Easy
+30,5,2,2,2,Smart Meal Prep
+25,7,1,1,2,Smart Meal Prep
+75,7,1,1,2,Home Cooking
+30,2,1,0,0,Home Cooking
+70,7,1,1,1,Home Cooking
+65,4,0,1,1,Home Cooking
+65,7,2,1,1,Flexible Lifestyle
+45,1,2,2,2,Flexible Lifestyle
+35,2,2,1,2,Flexible Lifestyle
+50,3,1,2,1,Home Cooking
+75,1,1,2,2,Home Cooking
+85,2,2,2,2,Flexible Lifestyle
+10,5,2,2,0,Quick & Easy
+70,0,1,1,1,Home Cooking
+65,1,1,1,1,Home Cooking
+30,2,0,1,1,Home Cooking
+40,3,0,0,1,Home Cooking
+75,2,2,1,0,Flexible Lifestyle
+40,0,0,1,1,Home Cooking
+75,1,2,0,0,Flexible Lifestyle
+65,6,1,0,0,Quick & Easy
+40,3,2,0,0,Flexible Lifestyle
+90,1,0,1,1,Home Cooking
+60,7,2,0,2,Flexible Lifestyle
+60,0,2,0,1,Flexible Lifestyle
+75,1,0,1,2,Home Cooking
+25,5,1,0,2,Quick & Easy
+80,4,0,0,1,Home Cooking
+50,4,0,1,0,Smart Meal Prep
+65,6,1,0,2,Quick & Easy
+10,7,0,1,0,Quick & Easy
+15,5,2,0,2,Quick & Easy
+35,2,0,1,0,Home Cooking
+70,2,0,2,2,Home Cooking
+80,7,2,2,1,Smart Meal Prep
+40,2,0,2,2,Home Cooking
+30,1,1,2,2,Home Cooking
+15,2,0,0,1,Quick & Easy
+30,0,1,0,0,Home Cooking
+10,0,1,2,2,Quick & Easy
+15,0,1,1,2,Quick & Easy
+75,2,0,0,0,Home Cooking
+15,6,0,2,1,Quick & Easy
+55,3,2,0,0,Flexible Lifestyle
+45,3,1,2,1,Home Cooking
+30,2,2,0,1,Flexible Lifestyle
+55,6,2,1,0,Flexible Lifestyle
+40,3,0,1,0,Smart Meal Prep
+65,6,2,0,2,Flexible Lifestyle
+15,2,0,0,0,Quick & Easy
+10,6,0,1,2,Quick & Easy
+25,3,2,1,0,Flexible Lifestyle
+80,7,2,2,2,Smart Meal Prep
+45,1,1,0,1,Home Cooking
+65,7,0,0,2,Quick & Easy
+10,4,2,1,1,Quick & Easy
+80,2,2,1,0,Flexible Lifestyle
+50,4,0,0,1,Home Cooking
+20,4,0,0,1,Quick & Easy
+55,5,2,2,0,Smart Meal Prep
+40,0,0,0,1,Home Cooking
+85,6,1,2,0,Smart Meal Prep
+80,7,0,1,2,Home Cooking
+50,6,2,1,0,Flexible Lifestyle
+25,2,2,0,0,Flexible Lifestyle
+85,0,1,0,0,Home Cooking
+65,6,0,0,1,Quick & Easy
+40,1,0,1,1,Home Cooking
+35,2,2,1,1,Flexible Lifestyle
+65,0,2,0,0,Flexible Lifestyle
+15,3,1,1,0,Quick & Easy
+75,5,1,0,2,Quick & Easy
+45,0,0,1,0,Home Cooking
+35,3,2,0,1,Flexible Lifestyle
+85,6,2,0,2,Flexible Lifestyle
+90,2,1,1,1,Home Cooking
+30,7,2,1,2,Flexible Lifestyle
+40,6,1,1,0,Smart Meal Prep
+65,2,0,0,2,Home Cooking
+55,2,2,1,1,Flexible Lifestyle
+45,6,1,1,2,Home Cooking
+75,7,2,1,2,Flexible Lifestyle
+35,2,1,2,1,Home Cooking
+15,3,1,0,0,Quick & Easy
+80,1,2,1,2,Flexible Lifestyle
+90,7,0,1,0,Smart Meal Prep
+65,7,0,1,2,Home Cooking
+80,3,0,2,2,Home Cooking
+55,7,0,1,0,Smart Meal Prep
+85,5,2,1,0,Flexible Lifestyle
+10,2,2,0,2,Quick & Easy
+30,3,0,1,1,Smart Meal Prep
+10,4,2,2,0,Quick & Easy
+80,7,2,1,2,Flexible Lifestyle
+55,0,0,2,0,Home Cooking
+45,6,0,1,0,Smart Meal Prep
+55,1,2,0,2,Flexible Lifestyle
+75,6,2,0,2,Flexible Lifestyle
+15,0,1,2,1,Quick & Easy
+50,1,1,1,2,Home Cooking
+70,4,2,1,2,Flexible Lifestyle
+40,1,1,0,0,Home Cooking
+80,6,0,2,0,Smart Meal Prep
+30,5,0,2,2,Smart Meal Prep
+15,0,2,1,1,Quick & Easy
+45,3,2,1,0,Flexible Lifestyle
+60,5,0,1,2,Home Cooking
+60,1,0,1,1,Home Cooking
+90,4,2,0,1,Flexible Lifestyle
+25,0,1,2,0,Flexible Lifestyle
+40,1,2,1,2,Flexible Lifestyle
+30,0,1,1,2,Home Cooking
+80,7,1,1,1,Home Cooking
+20,3,1,0,0,Quick & Easy
+55,2,2,1,2,Flexible Lifestyle
+65,0,0,2,1,Home Cooking
+35,4,2,1,0,Flexible Lifestyle
+35,7,2,2,2,Smart Meal Prep
+15,2,0,0,2,Quick & Easy
+85,1,2,1,0,Flexible Lifestyle
+75,3,2,0,0,Flexible Lifestyle
+90,2,0,2,0,Home Cooking
+50,2,0,2,0,Home Cooking
+55,6,0,2,1,Smart Meal Prep
+85,6,0,1,1,Home Cooking
+55,7,2,0,2,Flexible Lifestyle
+45,5,2,1,1,Flexible Lifestyle
+45,6,1,0,1,Quick & Easy
+25,3,0,0,2,Flexible Lifestyle
+25,7,2,1,0,Flexible Lifestyle
+10,2,0,2,0,Quick & Easy
+30,7,2,0,1,Flexible Lifestyle
+10,1,1,0,1,Quick & Easy
+20,7,0,0,0,Quick & Easy
+20,4,1,2,0,Quick & Easy
+55,5,1,2,0,Smart Meal Prep
+50,6,2,1,1,Flexible Lifestyle
+80,4,2,0,1,Flexible Lifestyle
+45,4,2,2,1,Smart Meal Prep
+35,6,0,1,1,Smart Meal Prep
+25,4,0,0,1,Flexible Lifestyle
+70,7,2,0,2,Flexible Lifestyle
+15,4,1,1,1,Quick & Easy
+10,4,2,1,0,Quick & Easy
+90,0,1,1,1,Home Cooking
+85,3,2,0,2,Flexible Lifestyle
+60,1,0,2,1,Home Cooking
+60,0,1,2,0,Home Cooking
+45,3,2,0,1,Flexible Lifestyle
+70,0,2,2,2,Flexible Lifestyle
+65,5,2,2,1,Smart Meal Prep
+45,5,0,2,2,Smart Meal Prep
+60,2,1,1,1,Home Cooking
+75,5,2,2,2,Smart Meal Prep
+40,4,1,1,2,Home Cooking
+40,4,0,2,1,Smart Meal Prep
+45,4,0,1,2,Home Cooking
+35,1,1,0,1,Home Cooking
+60,0,2,0,2,Flexible Lifestyle
+70,2,1,0,0,Home Cooking
+90,6,0,0,0,Quick & Easy
+40,2,0,1,0,Home Cooking
+85,5,2,0,2,Flexible Lifestyle
+50,6,0,1,0,Smart Meal Prep
+30,2,1,0,2,Home Cooking
+55,6,2,0,0,Flexible Lifestyle
+45,3,0,2,1,Home Cooking
+70,0,2,0,1,Flexible Lifestyle
+45,6,0,0,1,Quick & Easy
+40,1,0,0,1,Home Cooking
+35,3,2,0,2,Flexible Lifestyle
+70,1,0,0,0,Home Cooking
+40,1,0,1,2,Home Cooking
+35,6,1,2,0,Smart Meal Prep
+50,5,1,0,2,Quick & Easy
+60,7,1,1,1,Home Cooking
+85,6,2,1,2,Flexible Lifestyle
+40,3,2,0,2,Flexible Lifestyle
+10,4,1,1,1,Quick & Easy
+50,3,1,1,2,Home Cooking
+70,1,0,2,0,Home Cooking
+80,6,2,2,2,Smart Meal Prep
+40,5,0,2,1,Smart Meal Prep
+60,7,1,1,2,Home Cooking
+55,4,0,0,0,Flexible Lifestyle
+25,1,2,0,1,Flexible Lifestyle
+10,5,2,0,2,Quick & Easy
+85,7,2,0,0,Flexible Lifestyle
+65,7,2,1,0,Flexible Lifestyle
+30,0,1,2,1,Home Cooking
+65,2,2,2,1,Flexible Lifestyle
+75,4,1,2,2,Smart Meal Prep
+80,1,2,0,1,Flexible Lifestyle
+55,2,2,2,0,Flexible Lifestyle
+25,1,2,1,2,Flexible Lifestyle
+75,6,0,0,1,Quick & Easy
+35,5,0,1,0,Smart Meal Prep
+25,1,0,1,1,Flexible Lifestyle
+45,3,2,2,1,Flexible Lifestyle
+60,5,2,0,2,Flexible Lifestyle
+20,3,1,1,0,Quick & Easy
+85,0,0,2,2,Home Cooking
+45,1,0,0,0,Home Cooking
+40,3,0,0,0,Flexible Lifestyle
+75,1,2,1,2,Flexible Lifestyle
+60,2,1,0,0,Home Cooking
+50,3,2,0,1,Flexible Lifestyle
+80,5,1,0,0,Quick & Easy
+15,1,2,1,1,Quick & Easy
+60,6,0,2,0,Smart Meal Prep
+55,2,0,1,1,Home Cooking
+70,4,0,0,2,Home Cooking
+20,7,0,2,2,Quick & Easy
+45,0,2,0,1,Flexible Lifestyle
+90,5,0,2,0,Smart Meal Prep
+70,4,0,1,0,Smart Meal Prep
+50,4,1,2,1,Smart Meal Prep
+30,4,2,0,1,Flexible Lifestyle
+75,7,0,2,1,Smart Meal Prep
+15,7,0,0,1,Quick & Easy
+45,4,2,0,0,Flexible Lifestyle
+50,6,1,1,1,Home Cooking
+90,3,2,2,0,Flexible Lifestyle
+30,6,0,1,0,Smart Meal Prep
+60,2,1,2,2,Home Cooking
+90,0,1,0,2,Home Cooking
+70,2,1,1,1,Home Cooking
+50,0,1,1,2,Home Cooking
+80,6,0,2,1,Smart Meal Prep
+45,7,2,0,1,Flexible Lifestyle
+25,5,2,2,0,Smart Meal Prep
+25,4,1,1,2,Smart Meal Prep
+75,1,2,0,1,Flexible Lifestyle
+10,2,2,1,2,Quick & Easy
+55,0,1,0,1,Home Cooking
+15,5,0,0,0,Quick & Easy
+85,6,2,0,1,Flexible Lifestyle
+90,4,0,0,0,Flexible Lifestyle
+90,1,2,2,2,Flexible Lifestyle
+80,2,2,0,0,Flexible Lifestyle
+25,1,0,0,0,Flexible Lifestyle
+40,0,0,2,0,Home Cooking
+15,0,0,1,2,Quick & Easy
+70,4,0,2,0,Smart Meal Prep
+60,3,2,0,1,Flexible Lifestyle
+45,5,1,0,1,Quick & Easy
+15,1,1,2,2,Quick & Easy
+30,3,0,2,0,Smart Meal Prep
+65,5,2,2,0,Smart Meal Prep
+80,6,0,0,2,Quick & Easy
+25,3,2,1,2,Flexible Lifestyle
+15,2,2,1,0,Quick & Easy
+30,2,1,0,1,Home Cooking
+20,2,2,1,2,Quick & Easy
+55,5,1,0,2,Quick & Easy
+45,0,1,1,0,Home Cooking
+70,6,0,2,2,Smart Meal Prep
+45,4,0,2,2,Smart Meal Prep
+50,4,1,0,1,Home Cooking
+70,7,2,1,2,Flexible Lifestyle
+50,5,1,2,2,Smart Meal Prep
+20,0,1,1,2,Quick & Easy
+55,3,2,2,1,Flexible Lifestyle
+45,4,0,1,0,Smart Meal Prep
+20,0,1,0,1,Quick & Easy
+45,2,2,1,2,Flexible Lifestyle
+70,0,0,1,2,Home Cooking
+40,5,0,0,1,Quick & Easy
+60,2,1,0,2,Home Cooking
+20,1,0,2,2,Quick & Easy
+50,1,2,1,2,Flexible Lifestyle
+40,7,2,0,2,Flexible Lifestyle
+30,2,0,2,0,Home Cooking
+60,4,2,2,0,Smart Meal Prep
+70,6,1,2,0,Smart Meal Prep
+25,3,1,2,2,Smart Meal Prep
+25,2,2,1,0,Flexible Lifestyle
+35,5,1,0,1,Quick & Easy
+20,4,1,1,1,Quick & Easy
+45,2,1,0,1,Home Cooking
+25,4,2,2,1,Smart Meal Prep
+10,1,0,2,2,Quick & Easy
+55,1,0,2,0,Home Cooking
+15,1,0,1,2,Quick & Easy
+30,5,0,0,0,Quick & Easy
+85,4,2,0,0,Flexible Lifestyle
+80,0,0,1,1,Home Cooking
+25,3,2,1,1,Flexible Lifestyle
+15,3,2,1,2,Quick & Easy
+85,2,1,2,0,Home Cooking
+70,1,1,2,2,Home Cooking
+80,3,1,0,2,Home Cooking
+50,6,1,2,0,Smart Meal Prep
+70,0,0,1,1,Home Cooking
+70,2,0,0,1,Home Cooking
+75,4,2,0,2,Flexible Lifestyle
+10,0,2,1,1,Quick & Easy
+60,5,0,0,0,Quick & Easy
+80,1,1,1,0,Home Cooking
+45,0,0,0,2,Home Cooking
+85,4,0,0,2,Home Cooking
+50,7,1,0,2,Quick & Easy
+25,7,0,1,2,Smart Meal Prep
+15,0,2,0,1,Quick & Easy
+85,4,1,1,1,Home Cooking
+70,0,2,2,0,Flexible Lifestyle
+80,4,1,2,1,Smart Meal Prep
+70,0,1,2,0,Home Cooking
+40,1,2,1,1,Flexible Lifestyle
+90,4,2,0,0,Flexible Lifestyle
+90,6,1,1,0,Smart Meal Prep
+80,6,0,1,1,Home Cooking
+50,7,0,0,0,Quick & Easy
+65,5,2,1,0,Flexible Lifestyle
+35,2,0,1,1,Home Cooking
+70,6,0,0,1,Quick & Easy
+35,0,2,2,1,Flexible Lifestyle
+35,6,0,1,2,Smart Meal Prep
+90,2,1,0,0,Home Cooking
+40,7,2,1,0,Flexible Lifestyle
+20,1,1,2,1,Quick & Easy
+55,4,0,0,1,Home Cooking
+10,5,1,0,1,Quick & Easy
+35,5,2,0,1,Flexible Lifestyle
+10,3,0,1,1,Quick & Easy
+35,3,2,2,0,Flexible Lifestyle
+40,6,1,0,1,Quick & Easy
+15,6,2,2,0,Quick & Easy
+85,2,2,2,1,Flexible Lifestyle
+60,2,2,2,2,Flexible Lifestyle
+70,0,1,1,2,Home Cooking
+55,4,0,2,1,Smart Meal Prep
+15,7,0,0,0,Quick & Easy
+45,0,2,1,0,Flexible Lifestyle
+10,3,0,2,0,Quick & Easy
+50,0,0,0,0,Home Cooking
+50,0,0,1,1,Home Cooking
+10,7,2,1,2,Quick & Easy
+90,7,0,2,1,Smart Meal Prep
+70,6,0,1,0,Smart Meal Prep
+30,3,2,2,1,Flexible Lifestyle
+25,5,0,0,0,Quick & Easy
+40,3,1,0,2,Home Cooking
+40,2,1,1,1,Home Cooking
+65,2,0,2,0,Home Cooking
+55,2,0,0,2,Home Cooking
+45,2,2,0,1,Flexible Lifestyle
+50,4,0,2,0,Smart Meal Prep
+75,7,2,0,1,Flexible Lifestyle
+20,5,1,2,2,Quick & Easy
+90,3,1,1,0,Smart Meal Prep
+15,4,2,1,2,Quick & Easy
+25,3,1,1,0,Smart Meal Prep
+15,7,1,0,0,Quick & Easy
+10,7,0,2,0,Quick & Easy
+35,2,2,0,1,Flexible Lifestyle
+45,3,2,1,1,Flexible Lifestyle
+25,1,0,2,1,Flexible Lifestyle
+90,2,2,0,1,Flexible Lifestyle
+75,4,2,0,0,Flexible Lifestyle
+75,0,2,2,2,Flexible Lifestyle
+50,7,0,1,0,Smart Meal Prep
+75,5,2,2,0,Smart Meal Prep
+15,7,1,0,2,Quick & Easy
+90,3,2,0,0,Flexible Lifestyle
+30,5,0,0,2,Quick & Easy
+50,6,1,0,2,Quick & Easy
+65,3,1,0,2,Home Cooking
+40,6,1,0,2,Quick & Easy
+25,2,2,2,2,Flexible Lifestyle
+10,3,1,0,1,Quick & Easy
+50,0,0,2,1,Home Cooking
+60,4,1,1,1,Home Cooking
+10,6,1,2,1,Quick & Easy
+80,1,0,2,1,Home Cooking
+85,0,1,1,1,Home Cooking
+70,2,0,1,1,Home Cooking
+25,6,0,0,1,Quick & Easy
+40,0,1,2,0,Home Cooking
+85,2,0,0,0,Home Cooking
+20,4,1,2,1,Quick & Easy
+45,3,0,2,0,Smart Meal Prep
+70,7,2,1,0,Flexible Lifestyle
+80,2,1,2,2,Home Cooking
+85,0,2,0,1,Flexible Lifestyle
+45,2,0,1,2,Home Cooking
+80,2,1,2,1,Home Cooking
+15,4,0,0,1,Quick & Easy
+15,2,1,1,1,Quick & Easy
+15,6,2,2,2,Quick & Easy
+40,7,1,0,2,Quick & Easy
+35,7,1,2,1,Smart Meal Prep
+40,4,0,1,1,Home Cooking
+25,1,2,0,0,Flexible Lifestyle
+60,2,1,0,1,Home Cooking
+40,2,1,0,2,Home Cooking
+35,4,0,2,2,Smart Meal Prep
+75,2,0,2,1,Home Cooking
+90,5,1,2,2,Smart Meal Prep
+45,0,0,1,1,Home Cooking
+10,1,2,2,0,Quick & Easy
+50,0,2,2,2,Flexible Lifestyle
+60,5,2,1,1,Flexible Lifestyle
+10,0,0,1,2,Quick & Easy
+25,1,2,2,1,Flexible Lifestyle
+65,0,1,2,2,Home Cooking
+25,7,0,2,1,Smart Meal Prep
+60,1,0,1,0,Home Cooking
+10,7,0,2,2,Quick & Easy
+90,7,0,2,0,Smart Meal Prep
+50,1,1,2,1,Home Cooking
+15,2,2,1,1,Quick & Easy
+45,2,1,1,2,Home Cooking
+60,7,2,0,1,Flexible Lifestyle
+40,0,0,2,1,Home Cooking
+20,2,0,0,0,Quick & Easy
+40,5,0,0,0,Quick & Easy
+40,7,0,0,0,Quick & Easy
+25,1,1,1,1,Flexible Lifestyle
+80,4,0,1,0,Smart Meal Prep
+80,2,0,2,1,Home Cooking
+15,5,0,2,2,Quick & Easy
+35,1,2,0,1,Flexible Lifestyle
+70,7,0,0,2,Quick & Easy
+85,0,1,2,2,Home Cooking
+25,3,1,2,1,Smart Meal Prep
+30,6,2,1,0,Flexible Lifestyle
+50,7,2,1,0,Flexible Lifestyle
+50,0,2,0,1,Flexible Lifestyle
+45,0,1,1,1,Home Cooking
+30,3,1,0,2,Flexible Lifestyle
+35,6,0,2,1,Smart Meal Prep
+60,4,0,1,2,Home Cooking
+90,6,0,0,1,Quick & Easy
+20,4,0,0,0,Quick & Easy
+10,2,2,0,0,Quick & Easy
+80,4,1,2,2,Smart Meal Prep
+40,4,0,0,1,Home Cooking
+25,7,2,0,1,Flexible Lifestyle
+25,4,0,1,1,Smart Meal Prep
+60,4,0,2,2,Smart Meal Prep
+70,3,2,1,2,Flexible Lifestyle
+25,1,1,1,2,Flexible Lifestyle
+55,5,2,2,1,Smart Meal Prep
+45,1,1,2,1,Home Cooking
+35,0,1,0,2,Home Cooking
+50,1,0,2,2,Home Cooking
+85,5,0,0,0,Quick & Easy
+55,3,0,2,2,Home Cooking
+25,7,0,1,0,Smart Meal Prep
+65,3,1,2,2,Home Cooking
+40,7,1,0,0,Quick & Easy
+25,5,1,1,1,Smart Meal Prep
+40,6,1,2,1,Smart Meal Prep
+35,5,1,2,0,Smart Meal Prep
+60,2,2,2,1,Flexible Lifestyle
+90,4,0,1,2,Home Cooking
+15,0,0,2,1,Quick & Easy
+90,6,1,2,0,Smart Meal Prep
+10,5,2,2,1,Quick & Easy
+60,7,1,0,1,Quick & Easy
+70,2,1,0,1,Home Cooking
+35,0,2,0,1,Flexible Lifestyle
+25,1,1,2,2,Flexible Lifestyle
+40,4,2,0,2,Flexible Lifestyle
+15,1,1,0,2,Quick & Easy
+80,3,2,2,2,Flexible Lifestyle
+85,7,0,1,0,Smart Meal Prep
+10,7,2,2,2,Quick & Easy
+25,5,2,2,1,Smart Meal Prep
+25,0,1,2,2,Flexible Lifestyle
+80,0,1,2,1,Home Cooking
+85,0,1,2,1,Home Cooking
+20,2,0,2,0,Quick & Easy
+35,6,1,0,0,Quick & Easy
+25,7,1,2,0,Smart Meal Prep
+35,1,1,1,2,Home Cooking
+45,1,2,2,0,Flexible Lifestyle
+85,7,2,0,1,Flexible Lifestyle
+55,4,1,1,1,Home Cooking
+85,4,0,2,0,Smart Meal Prep
+35,6,0,0,1,Quick & Easy
+20,4,0,2,0,Quick & Easy
+55,4,0,1,0,Smart Meal Prep
+60,6,2,0,0,Flexible Lifestyle
+55,5,2,0,0,Flexible Lifestyle
+30,2,1,2,0,Home Cooking
+75,4,1,2,0,Smart Meal Prep
+70,1,1,2,1,Home Cooking
+35,3,1,0,2,Flexible Lifestyle
+40,0,1,1,1,Home Cooking
+70,3,2,1,1,Flexible Lifestyle
+20,4,0,2,2,Quick & Easy
+80,7,0,0,2,Quick & Easy
+15,5,0,1,0,Quick & Easy
+60,3,2,1,0,Flexible Lifestyle
+20,1,1,0,1,Quick & Easy
+80,6,1,2,2,Smart Meal Prep
+65,6,0,2,0,Smart Meal Prep
+70,7,1,0,1,Quick & Easy
+40,7,2,1,2,Flexible Lifestyle
+45,5,2,1,0,Flexible Lifestyle
+25,6,1,0,1,Quick & Easy
+35,7,2,2,1,Smart Meal Prep
+50,2,2,0,0,Flexible Lifestyle
+20,3,0,0,1,Quick & Easy
+80,4,2,2,2,Smart Meal Prep
+20,3,2,1,1,Quick & Easy
+35,0,0,2,0,Home Cooking
+90,0,1,1,2,Home Cooking
+85,4,1,2,1,Smart Meal Prep
+25,3,0,1,1,Smart Meal Prep
+25,1,2,1,0,Flexible Lifestyle
+70,5,2,2,2,Smart Meal Prep
+55,2,2,0,0,Flexible Lifestyle
+80,7,1,2,2,Smart Meal Prep
+75,0,1,0,2,Home Cooking
+15,7,0,1,0,Quick & Easy
+75,3,2,0,1,Flexible Lifestyle
+85,7,0,1,1,Home Cooking
+55,4,0,2,0,Smart Meal Prep
+35,6,2,1,2,Flexible Lifestyle
+55,6,1,2,1,Smart Meal Prep
+15,5,1,1,1,Quick & Easy
+35,4,1,1,0,Smart Meal Prep
+40,3,1,0,1,Home Cooking
+25,4,0,1,2,Smart Meal Prep
+75,5,2,0,1,Flexible Lifestyle
+65,6,1,2,0,Smart Meal Prep
+20,0,1,1,0,Quick & Easy
+65,1,0,1,1,Home Cooking
+20,7,1,1,0,Quick & Easy
+10,7,1,2,2,Quick & Easy
+80,5,2,1,0,Flexible Lifestyle
+40,5,2,1,2,Flexible Lifestyle
+10,3,1,2,0,Quick & Easy
+25,2,0,1,1,Flexible Lifestyle
+75,7,0,0,0,Quick & Easy
+30,6,0,0,2,Quick & Easy
+90,3,0,1,1,Home Cooking
+50,4,2,2,0,Smart Meal Prep
+40,5,1,1,0,Smart Meal Prep
+30,5,2,2,0,Smart Meal Prep
+20,1,1,1,2,Quick & Easy
+85,0,2,0,0,Flexible Lifestyle
+55,0,1,1,0,Home Cooking
+60,3,2,0,0,Flexible Lifestyle
+55,2,2,0,1,Flexible Lifestyle
+20,1,2,2,1,Quick & Easy
+50,6,0,0,2,Quick & Easy
+25,6,1,2,0,Smart Meal Prep
+40,6,2,2,1,Smart Meal Prep
+45,5,2,2,1,Smart Meal Prep
+15,4,0,0,0,Quick & Easy
+60,7,1,1,0,Smart Meal Prep
+65,0,2,2,2,Flexible Lifestyle
+30,1,0,2,0,Home Cooking
+85,1,0,0,2,Home Cooking
+50,0,0,1,0,Home Cooking
+50,0,2,0,0,Flexible Lifestyle
+60,1,1,0,0,Home Cooking
+70,5,0,2,2,Smart Meal Prep
+55,4,2,1,1,Flexible Lifestyle
+55,6,2,0,1,Flexible Lifestyle
+70,1,2,2,2,Flexible Lifestyle
+15,4,1,1,2,Quick & Easy
+40,4,2,2,2,Smart Meal Prep
+35,7,0,1,1,Smart Meal Prep
+30,1,1,0,1,Home Cooking
+70,6,0,2,0,Smart Meal Prep
+10,0,0,2,0,Quick & Easy
+65,3,0,1,0,Smart Meal Prep
+50,4,1,0,2,Home Cooking
+70,2,2,2,1,Flexible Lifestyle
+85,5,0,1,0,Smart Meal Prep
+25,6,2,1,2,Flexible Lifestyle
+20,1,2,1,1,Quick & Easy
+30,4,1,1,0,Smart Meal Prep
+25,6,1,1,1,Smart Meal Prep
+45,6,0,2,0,Smart Meal Prep
+40,4,2,0,1,Flexible Lifestyle
+15,0,2,2,1,Quick & Easy
+60,3,0,1,0,Smart Meal Prep
+75,3,0,1,2,Home Cooking
+30,7,1,1,2,Smart Meal Prep
+45,1,2,0,1,Flexible Lifestyle
+80,0,2,1,1,Flexible Lifestyle
+70,4,2,1,0,Flexible Lifestyle
+40,2,1,1,0,Home Cooking
+90,3,0,2,0,Smart Meal Prep
+60,5,1,1,2,Home Cooking
+70,0,1,2,1,Home Cooking
+20,3,1,2,0,Quick & Easy
+65,5,0,2,1,Smart Meal Prep
+10,3,2,1,1,Quick & Easy
+60,5,2,0,1,Flexible Lifestyle
+55,1,2,0,1,Flexible Lifestyle
+75,7,1,0,2,Quick & Easy
+20,0,2,1,0,Quick & Easy
+20,4,0,2,1,Quick & Easy
+55,3,1,1,2,Home Cooking
+55,5,2,2,2,Smart Meal Prep
+20,7,2,0,0,Quick & Easy
+75,7,0,1,0,Smart Meal Prep
+70,3,0,0,1,Home Cooking
+75,0,2,1,2,Flexible Lifestyle
+85,1,0,2,0,Home Cooking
+20,3,2,2,1,Quick & Easy
+25,2,2,0,1,Flexible Lifestyle
+20,6,1,2,2,Quick & Easy
+15,5,1,0,0,Quick & Easy
+85,4,1,0,2,Home Cooking
+30,1,1,2,0,Home Cooking
+30,3,0,1,0,Smart Meal Prep
+20,2,2,2,1,Quick & Easy
+40,6,0,1,2,Home Cooking
+70,1,2,1,2,Flexible Lifestyle
+20,4,2,0,2,Quick & Easy
+70,1,1,0,2,Home Cooking
+55,7,0,0,1,Quick & Easy
+60,6,2,2,0,Smart Meal Prep
+10,3,2,1,0,Quick & Easy
+60,6,1,1,1,Home Cooking
+30,2,2,0,0,Flexible Lifestyle
+40,6,1,1,1,Home Cooking
+15,2,0,2,2,Quick & Easy
+70,3,2,1,0,Flexible Lifestyle
+80,5,2,2,0,Smart Meal Prep
+15,4,0,1,0,Quick & Easy
+40,3,1,2,1,Home Cooking
+50,0,1,0,0,Home Cooking
+45,1,1,0,2,Home Cooking
+80,0,1,1,1,Home Cooking
+30,3,0,0,2,Flexible Lifestyle
+20,5,2,1,2,Quick & Easy
+10,2,0,1,1,Quick & Easy
+85,3,0,2,2,Home Cooking
+60,5,2,2,0,Smart Meal Prep
+25,7,1,0,2,Quick & Easy
+65,0,2,1,1,Flexible Lifestyle
+80,3,1,1,0,Smart Meal Prep
+20,6,0,1,0,Quick & Easy
+25,4,2,1,0,Flexible Lifestyle
+30,1,2,0,1,Flexible Lifestyle
+15,3,2,1,1,Quick & Easy
+35,0,1,2,0,Home Cooking
+10,7,1,1,0,Quick & Easy
+30,1,0,0,0,Home Cooking
+65,2,2,2,2,Flexible Lifestyle
+45,5,1,2,2,Smart Meal Prep
+40,6,0,2,0,Smart Meal Prep
+80,3,2,0,1,Flexible Lifestyle
+85,0,0,0,0,Home Cooking
+85,7,0,0,0,Quick & Easy
+90,5,2,0,1,Flexible Lifestyle
+15,5,1,0,2,Quick & Easy
+60,3,0,0,2,Home Cooking
+70,4,1,0,1,Home Cooking
+50,5,0,0,2,Quick & Easy
+65,1,2,0,2,Flexible Lifestyle
+65,1,0,1,0,Home Cooking
+20,4,2,2,2,Quick & Easy
+15,5,0,0,2,Quick & Easy
+50,6,1,2,1,Smart Meal Prep
+10,0,2,0,1,Quick & Easy
+10,2,1,0,1,Quick & Easy
+90,0,0,0,2,Home Cooking
+40,5,0,2,0,Smart Meal Prep
+70,1,2,0,0,Flexible Lifestyle
+35,0,0,1,0,Home Cooking
+40,6,0,1,0,Smart Meal Prep
+50,2,0,0,2,Home Cooking
+10,6,2,1,0,Quick & Easy
+75,7,0,2,2,Smart Meal Prep
+20,0,2,0,1,Quick & Easy
+25,4,0,2,1,Smart Meal Prep
+35,7,1,2,0,Smart Meal Prep
+35,0,0,2,2,Home Cooking
+50,6,0,0,0,Quick & Easy
+90,0,2,2,0,Flexible Lifestyle
+80,1,0,1,0,Home Cooking
+30,1,1,0,0,Home Cooking
+55,3,2,0,1,Flexible Lifestyle
+70,3,0,1,1,Home Cooking
+15,4,0,1,2,Quick & Easy
+55,6,0,2,2,Smart Meal Prep
+85,5,1,1,2,Home Cooking
+80,3,0,0,0,Flexible Lifestyle
+15,1,0,2,0,Quick & Easy
+60,2,0,2,2,Home Cooking
+75,7,1,2,0,Smart Meal Prep
+80,5,0,1,1,Home Cooking
+10,6,0,0,0,Quick & Easy
+80,2,1,2,0,Home Cooking
+70,2,2,0,0,Flexible Lifestyle
+75,6,2,2,1,Smart Meal Prep
+20,3,0,0,0,Quick & Easy
+50,2,0,1,0,Home Cooking
+10,1,1,2,0,Quick & Easy
+85,6,0,0,0,Quick & Easy
+75,4,2,0,1,Flexible Lifestyle
+20,7,1,1,1,Quick & Easy
+35,2,1,0,0,Home Cooking
+60,5,2,1,2,Flexible Lifestyle
+55,6,0,1,1,Home Cooking
+30,0,0,0,0,Home Cooking
+80,5,0,1,0,Smart Meal Prep
+45,0,0,0,1,Home Cooking
+45,2,1,2,2,Home Cooking
+55,4,1,0,1,Home Cooking
+20,7,1,0,1,Quick & Easy
+35,0,2,0,0,Flexible Lifestyle
+15,7,2,2,1,Quick & Easy
+55,6,1,1,0,Smart Meal Prep
+50,0,0,2,2,Home Cooking
+15,0,0,2,0,Quick & Easy
+35,0,2,1,2,Flexible Lifestyle
+70,1,2,1,1,Flexible Lifestyle
+25,6,2,1,0,Flexible Lifestyle
+80,7,1,1,0,Smart Meal Prep
+85,6,0,2,1,Smart Meal Prep
+25,2,2,2,1,Flexible Lifestyle
+20,1,0,2,1,Quick & Easy
+45,5,2,2,0,Smart Meal Prep
+85,0,1,0,2,Home Cooking
+10,0,0,0,1,Quick & Easy
+35,2,1,1,2,Home Cooking
+50,4,2,0,2,Flexible Lifestyle
+80,2,0,1,0,Home Cooking
+65,2,1,2,0,Home Cooking
+65,3,0,1,1,Home Cooking
+70,3,1,0,1,Home Cooking
+10,2,0,2,1,Quick & Easy
+85,5,1,1,0,Smart Meal Prep
+55,5,2,1,2,Flexible Lifestyle
+90,4,1,0,0,Flexible Lifestyle
+80,1,1,2,0,Home Cooking
+90,5,0,0,2,Quick & Easy
+80,7,2,0,2,Flexible Lifestyle
+50,3,2,0,2,Flexible Lifestyle
+75,6,1,1,1,Home Cooking
+60,1,1,1,0,Home Cooking
+75,5,0,0,2,Quick & Easy
+30,6,1,1,0,Smart Meal Prep
+65,0,1,1,0,Home Cooking
+35,4,2,0,2,Flexible Lifestyle
+80,5,2,1,2,Flexible Lifestyle
+35,3,0,1,1,Smart Meal Prep
+35,2,2,0,0,Flexible Lifestyle
+20,2,0,2,2,Quick & Easy
+10,5,2,1,1,Quick & Easy
+85,0,0,0,2,Home Cooking
+30,3,1,2,1,Smart Meal Prep
+10,3,0,2,2,Quick & Easy
+15,6,0,1,1,Quick & Easy
+35,3,0,2,2,Smart Meal Prep
+65,3,2,2,1,Flexible Lifestyle
+85,1,2,0,1,Flexible Lifestyle
+30,3,1,2,0,Smart Meal Prep
+80,7,1,1,2,Home Cooking
+25,5,0,2,0,Smart Meal Prep
+70,6,0,1,1,Home Cooking
+30,4,2,0,2,Flexible Lifestyle
+80,4,1,1,0,Smart Meal Prep
+70,2,1,1,2,Home Cooking
+85,3,2,1,1,Flexible Lifestyle
+10,4,1,2,2,Quick & Easy
+50,7,1,2,0,Smart Meal Prep
+90,1,2,1,2,Flexible Lifestyle
+20,0,1,2,2,Quick & Easy
+50,4,1,2,2,Smart Meal Prep
+15,4,1,2,1,Quick & Easy
+90,3,2,0,2,Flexible Lifestyle
+50,0,0,1,2,Home Cooking
+35,6,1,0,2,Quick & Easy
+60,6,0,0,0,Quick & Easy
+35,7,2,1,1,Flexible Lifestyle
+85,3,0,0,0,Flexible Lifestyle
+65,3,1,1,2,Home Cooking
+90,1,0,0,2,Home Cooking
+45,6,1,1,0,Smart Meal Prep
+35,1,1,0,0,Home Cooking
+10,6,2,1,1,Quick & Easy
+50,5,1,1,0,Smart Meal Prep
+85,7,0,0,2,Quick & Easy
+35,6,2,2,0,Smart Meal Prep
+50,4,2,0,0,Flexible Lifestyle
+25,6,2,0,0,Flexible Lifestyle
+35,7,1,0,0,Quick & Easy
+60,3,0,2,1,Home Cooking
+40,4,2,1,2,Flexible Lifestyle
+50,5,2,1,0,Flexible Lifestyle
+45,6,0,0,0,Quick & Easy
+75,3,0,0,0,Flexible Lifestyle
+50,7,1,2,2,Smart Meal Prep
+85,2,2,0,1,Flexible Lifestyle
+65,2,0,0,0,Home Cooking
+50,7,0,1,2,Home Cooking
+75,0,1,0,0,Home Cooking
+30,4,0,0,0,Flexible Lifestyle
+40,5,1,0,1,Quick & Easy
+60,0,2,2,1,Flexible Lifestyle
+55,5,1,1,1,Home Cooking
+20,6,0,0,2,Quick & Easy
+50,4,0,0,2,Home Cooking
+45,1,2,1,2,Flexible Lifestyle
+65,7,1,0,0,Quick & Easy
+25,0,2,2,1,Flexible Lifestyle
+25,2,2,1,1,Flexible Lifestyle
+60,2,2,0,0,Flexible Lifestyle
+75,5,0,1,0,Smart Meal Prep
+65,6,0,1,0,Smart Meal Prep
+40,2,0,1,2,Home Cooking
+70,2,2,0,2,Flexible Lifestyle
+35,4,0,2,0,Smart Meal Prep
+80,0,1,0,2,Home Cooking
+30,3,1,0,1,Flexible Lifestyle
+85,2,2,1,2,Flexible Lifestyle
+55,2,0,2,0,Home Cooking
+90,4,1,1,1,Home Cooking
+65,0,0,1,1,Home Cooking
+90,3,0,0,1,Home Cooking
+10,3,0,0,1,Quick & Easy
+70,7,0,0,1,Quick & Easy
+55,7,2,1,0,Flexible Lifestyle
+15,1,1,0,0,Quick & Easy
+65,6,1,2,2,Smart Meal Prep
+90,4,2,2,2,Smart Meal Prep
+75,6,2,1,1,Flexible Lifestyle
+20,5,1,1,2,Quick & Easy
+80,1,1,2,2,Home Cooking
+70,7,2,2,1,Smart Meal Prep
+80,6,1,0,0,Quick & Easy
+80,6,0,1,0,Smart Meal Prep
+80,0,2,1,2,Flexible Lifestyle
+45,1,2,1,1,Flexible Lifestyle
+40,2,1,0,0,Home Cooking
+30,0,2,0,0,Flexible Lifestyle
+15,2,0,2,0,Quick & Easy
+45,6,2,1,0,Flexible Lifestyle
+65,7,1,2,1,Smart Meal Prep
+65,5,2,1,2,Flexible Lifestyle
+15,6,2,0,2,Quick & Easy
+65,0,1,2,0,Home Cooking
+65,7,0,2,1,Smart Meal Prep
+20,7,1,1,2,Quick & Easy
+10,1,2,0,0,Quick & Easy
+10,6,0,0,1,Quick & Easy
+20,5,1,1,1,Quick & Easy
+75,5,1,0,0,Quick & Easy
+20,0,0,0,0,Quick & Easy
+35,4,0,0,0,Flexible Lifestyle
+10,1,1,1,2,Quick & Easy
+60,4,2,0,2,Flexible Lifestyle
+55,1,0,2,1,Home Cooking
+35,3,2,1,0,Flexible Lifestyle
+30,1,2,2,2,Flexible Lifestyle
+60,6,1,1,0,Smart Meal Prep
+35,6,2,1,1,Flexible Lifestyle
+60,3,1,1,2,Home Cooking
+45,4,1,0,0,Flexible Lifestyle
+15,3,2,2,2,Quick & Easy
+65,0,1,0,2,Home Cooking
+65,4,0,0,0,Flexible Lifestyle
+50,3,1,0,2,Home Cooking
+10,3,2,0,2,Quick & Easy
+55,2,0,1,0,Home Cooking
+30,1,1,2,1,Home Cooking
+15,6,0,1,2,Quick & Easy
+60,3,0,0,0,Flexible Lifestyle
+40,5,1,2,1,Smart Meal Prep
+70,7,1,0,2,Quick & Easy
+50,1,2,1,1,Flexible Lifestyle
+65,1,1,0,1,Home Cooking
+20,4,0,1,2,Quick & Easy
+80,2,1,1,1,Home Cooking
+25,2,1,1,2,Flexible Lifestyle
+55,3,1,2,1,Home Cooking
+50,1,2,2,0,Flexible Lifestyle
+35,4,0,1,2,Smart Meal Prep
+80,0,0,0,2,Home Cooking
+65,4,2,1,0,Flexible Lifestyle
+50,5,0,1,1,Home Cooking
+15,2,1,1,0,Quick & Easy
+65,3,1,2,0,Smart Meal Prep
+25,2,1,2,0,Flexible Lifestyle
+25,7,0,0,2,Quick & Easy
+15,3,1,2,1,Quick & Easy
+10,4,0,2,0,Quick & Easy
+90,5,0,0,1,Quick & Easy
+35,0,1,1,1,Home Cooking
+20,1,1,0,0,Quick & Easy
+60,7,1,0,2,Quick & Easy
+50,5,0,1,0,Smart Meal Prep
+60,1,2,0,1,Flexible Lifestyle
+20,5,1,2,1,Quick & Easy
+40,0,1,1,0,Home Cooking
+55,1,0,0,1,Home Cooking
+25,0,1,0,0,Flexible Lifestyle
+45,0,2,1,2,Flexible Lifestyle
+15,6,0,0,0,Quick & Easy
+30,0,2,0,2,Flexible Lifestyle
+80,3,0,0,1,Home Cooking
+55,1,0,1,2,Home Cooking
+85,4,0,1,1,Home Cooking
+30,4,1,0,2,Flexible Lifestyle
+45,7,0,0,2,Quick & Easy
+35,3,2,2,2,Flexible Lifestyle
+65,4,1,1,2,Home Cooking
+40,4,0,1,2,Home Cooking
+60,1,1,2,0,Home Cooking
+80,4,1,0,2,Home Cooking
+85,3,1,2,2,Home Cooking
+20,5,2,2,1,Quick & Easy
+50,2,1,0,1,Home Cooking
+45,7,0,2,0,Smart Meal Prep
+35,6,0,0,0,Quick & Easy
+65,6,2,2,0,Smart Meal Prep
+75,3,1,1,1,Home Cooking
+45,7,0,0,0,Quick & Easy
+55,0,0,2,1,Home Cooking
+80,7,0,1,0,Smart Meal Prep
+60,1,0,2,0,Home Cooking
+50,0,2,2,1,Flexible Lifestyle
+25,2,0,1,0,Flexible Lifestyle
+60,2,2,1,2,Flexible Lifestyle
+45,2,1,1,1,Home Cooking
+55,3,0,0,2,Home Cooking
+65,0,2,2,0,Flexible Lifestyle
+70,4,2,1,1,Flexible Lifestyle
+75,4,1,1,2,Home Cooking
+80,7,0,1,1,Home Cooking
+85,3,1,1,2,Home Cooking
+60,1,0,1,2,Home Cooking
+50,4,2,1,2,Flexible Lifestyle
+80,6,2,0,2,Flexible Lifestyle
+60,3,0,1,2,Home Cooking
+10,0,1,1,1,Quick & Easy
+45,2,0,0,0,Home Cooking
+65,6,1,0,1,Quick & Easy
+90,1,1,1,0,Home Cooking
+65,4,1,0,1,Home Cooking
+80,2,1,0,1,Home Cooking
+10,1,2,0,2,Quick & Easy
+40,3,1,1,1,Home Cooking
+85,7,0,2,0,Smart Meal Prep
+90,2,0,2,2,Home Cooking
+25,5,2,0,2,Flexible Lifestyle
+65,2,1,1,2,Home Cooking
+30,0,1,2,2,Home Cooking
+55,4,2,2,0,Smart Meal Prep
+85,5,0,2,0,Smart Meal Prep
+15,0,1,0,2,Quick & Easy
+85,6,0,0,2,Quick & Easy
+15,4,1,2,0,Quick & Easy
+70,5,0,1,0,Smart Meal Prep
+45,2,0,1,1,Home Cooking
+15,1,0,2,1,Quick & Easy
+15,1,2,0,2,Quick & Easy
+35,3,0,2,0,Smart Meal Prep
+55,6,2,1,2,Flexible Lifestyle
+70,7,2,0,1,Flexible Lifestyle
+55,1,1,1,2,Home Cooking
+80,3,1,1,1,Home Cooking
+45,2,1,2,0,Home Cooking
+10,7,0,1,2,Quick & Easy
+30,2,0,0,0,Home Cooking
+25,3,1,0,2,Flexible Lifestyle
+65,0,2,0,1,Flexible Lifestyle
+45,4,2,2,0,Smart Meal Prep
+55,7,2,2,1,Smart Meal Prep
+30,4,2,2,2,Smart Meal Prep
+70,4,0,1,1,Home Cooking
+50,7,1,1,0,Smart Meal Prep
+75,5,2,0,0,Flexible Lifestyle
+90,0,2,1,0,Flexible Lifestyle
+60,6,0,0,2,Quick & Easy
+85,1,2,2,2,Flexible Lifestyle
+25,0,0,0,0,Flexible Lifestyle
+15,6,1,1,2,Quick & Easy
+75,3,0,2,0,Smart Meal Prep
+90,2,1,2,0,Home Cooking
+25,1,1,1,0,Flexible Lifestyle
+35,6,2,0,1,Flexible Lifestyle
+30,6,2,0,0,Flexible Lifestyle
+45,4,1,2,2,Smart Meal Prep
+75,0,2,2,1,Flexible Lifestyle
+60,6,2,1,0,Flexible Lifestyle
+60,5,0,2,0,Smart Meal Prep
+85,4,0,0,0,Flexible Lifestyle
+70,3,2,0,2,Flexible Lifestyle
+90,0,1,2,0,Home Cooking
+65,0,0,0,2,Home Cooking
+10,6,1,1,2,Quick & Easy
+80,5,1,1,2,Home Cooking
+65,4,0,1,2,Home Cooking
+30,5,2,2,1,Smart Meal Prep
+65,7,2,2,2,Smart Meal Prep
+60,0,1,1,2,Home Cooking
+10,2,2,0,1,Quick & Easy
+25,5,2,0,0,Flexible Lifestyle
+25,1,1,0,2,Flexible Lifestyle
+50,7,1,0,1,Quick & Easy
+20,6,2,0,1,Quick & Easy
+50,1,1,0,1,Home Cooking
+55,3,1,0,1,Home Cooking
+65,6,2,2,1,Smart Meal Prep
+10,4,0,2,1,Quick & Easy
+40,2,2,2,0,Flexible Lifestyle
+50,2,1,0,2,Home Cooking
+70,1,0,1,0,Home Cooking
+90,6,2,1,2,Flexible Lifestyle
+90,2,2,2,2,Flexible Lifestyle
+10,4,2,2,1,Quick & Easy
+30,2,0,1,0,Home Cooking
+45,0,0,0,0,Home Cooking
+20,6,1,2,1,Quick & Easy
+65,7,1,0,1,Quick & Easy
+30,2,2,0,2,Flexible Lifestyle
+55,2,0,2,2,Home Cooking
+70,3,1,1,1,Home Cooking
+35,1,2,1,0,Flexible Lifestyle
+80,1,1,0,1,Home Cooking
+65,7,2,2,0,Smart Meal Prep
+15,7,2,0,0,Quick & Easy
+15,5,1,1,2,Quick & Easy
+45,3,2,1,2,Flexible Lifestyle
+75,5,0,1,2,Home Cooking
+60,2,0,2,0,Home Cooking
+90,4,2,2,0,Smart Meal Prep
+90,5,0,0,0,Quick & Easy
+10,2,2,1,0,Quick & Easy
+50,1,2,0,2,Flexible Lifestyle
+60,6,1,0,0,Quick & Easy
+25,3,2,0,0,Flexible Lifestyle
+65,6,0,2,1,Smart Meal Prep
+65,6,1,1,1,Home Cooking
+15,0,0,1,1,Quick & Easy
+85,0,0,0,1,Home Cooking
+90,5,1,0,1,Quick & Easy
+50,2,2,2,0,Flexible Lifestyle
+70,3,0,1,2,Home Cooking
+65,7,2,0,0,Flexible Lifestyle
+15,6,1,1,0,Quick & Easy
+80,5,2,2,2,Smart Meal Prep
+70,0,0,1,0,Home Cooking
+20,7,2,1,0,Quick & Easy
+25,7,0,0,1,Quick & Easy
+45,4,1,2,1,Smart Meal Prep
+90,2,1,1,2,Home Cooking
+70,2,2,2,2,Flexible Lifestyle
+25,5,0,0,2,Quick & Easy
+20,6,1,0,0,Quick & Easy
+65,5,1,2,0,Smart Meal Prep
+55,2,1,0,1,Home Cooking
+60,7,2,1,0,Flexible Lifestyle
+35,3,0,0,0,Flexible Lifestyle
+40,2,0,1,1,Home Cooking
+35,4,0,2,1,Smart Meal Prep
+65,1,0,2,0,Home Cooking
+55,1,0,0,0,Home Cooking
+50,3,0,1,0,Smart Meal Prep
+55,7,2,2,0,Smart Meal Prep
+25,6,0,2,1,Smart Meal Prep
+25,6,1,2,1,Smart Meal Prep
+20,5,0,1,1,Quick & Easy
+75,6,1,2,0,Smart Meal Prep
+15,7,1,1,0,Quick & Easy
+45,1,0,1,1,Home Cooking
+15,3,1,2,2,Quick & Easy
+65,1,1,0,2,Home Cooking
+65,1,0,0,1,Home Cooking
+20,5,0,2,2,Quick & Easy
+45,3,2,2,2,Flexible Lifestyle
+10,3,2,0,1,Quick & Easy
+70,6,2,1,1,Flexible Lifestyle
+50,1,1,2,2,Home Cooking
+50,7,2,1,2,Flexible Lifestyle
+45,3,0,0,1,Home Cooking
+45,6,1,0,0,Quick & Easy
+60,0,1,1,0,Home Cooking
+45,3,0,1,2,Home Cooking
+75,2,2,2,0,Flexible Lifestyle
+35,5,0,2,2,Smart Meal Prep
+40,5,2,2,0,Smart Meal Prep
+10,2,0,0,1,Quick & Easy
+60,3,2,2,0,Flexible Lifestyle
+85,1,0,1,0,Home Cooking
+40,1,1,2,2,Home Cooking
+25,4,1,1,1,Smart Meal Prep
+90,3,0,2,2,Home Cooking
+35,4,2,1,1,Flexible Lifestyle
+85,6,1,0,1,Quick & Easy
+65,2,1,1,0,Home Cooking
+55,5,0,1,2,Home Cooking
+75,0,1,1,1,Home Cooking
+85,1,1,1,2,Home Cooking
+90,6,0,0,2,Quick & Easy
+70,2,0,0,2,Home Cooking
+45,3,2,0,2,Flexible Lifestyle
+30,7,2,1,0,Flexible Lifestyle
+50,5,2,1,2,Flexible Lifestyle
+55,3,0,0,1,Home Cooking
+10,2,1,1,2,Quick & Easy
+90,5,0,1,2,Home Cooking
+60,3,1,1,1,Home Cooking
+50,3,2,1,1,Flexible Lifestyle
+45,6,2,2,2,Smart Meal Prep
+25,4,0,0,0,Flexible Lifestyle
+65,4,2,0,0,Flexible Lifestyle
+65,6,2,0,1,Flexible Lifestyle
+10,6,0,2,0,Quick & Easy
+10,7,1,1,1,Quick & Easy
+30,5,1,0,1,Quick & Easy
+10,2,1,0,0,Quick & Easy
+65,3,0,2,2,Home Cooking
+75,2,0,2,0,Home Cooking
+60,4,0,1,0,Smart Meal Prep
+75,4,0,2,0,Smart Meal Prep
+30,7,2,2,1,Smart Meal Prep
+85,0,1,0,1,Home Cooking
+65,1,1,2,1,Home Cooking
+65,2,1,2,1,Home Cooking
+60,1,2,1,2,Flexible Lifestyle
+20,6,2,0,0,Quick & Easy
+65,6,1,1,2,Home Cooking
+70,3,1,0,2,Home Cooking
+25,7,2,0,2,Flexible Lifestyle
+90,4,1,2,1,Smart Meal Prep
+20,1,2,1,0,Quick & Easy
+75,0,0,1,0,Home Cooking
+40,7,2,2,0,Smart Meal Prep
+65,4,2,0,1,Flexible Lifestyle
+90,3,1,0,2,Home Cooking
+30,4,2,1,1,Flexible Lifestyle
+75,2,0,1,1,Home Cooking
+70,7,1,1,0,Smart Meal Prep
+40,6,1,0,0,Quick & Easy
+35,5,2,2,1,Smart Meal Prep
+15,7,2,0,1,Quick & Easy
+45,0,1,2,0,Home Cooking
+65,3,1,1,1,Home Cooking
+35,1,2,0,2,Flexible Lifestyle
+50,7,1,1,1,Home Cooking
+75,5,0,2,0,Smart Meal Prep
+25,7,2,2,0,Smart Meal Prep
+15,2,2,1,2,Quick & Easy
+60,7,1,2,1,Smart Meal Prep
+80,3,1,0,1,Home Cooking
+15,0,2,2,0,Quick & Easy
+10,6,1,0,1,Quick & Easy
+25,4,2,2,2,Smart Meal Prep
+20,7,1,0,2,Quick & Easy
+75,1,2,1,1,Flexible Lifestyle
+55,6,0,1,2,Home Cooking
+55,2,0,1,2,Home Cooking
+55,7,1,1,0,Smart Meal Prep
+35,3,0,0,2,Flexible Lifestyle
+30,4,2,1,0,Flexible Lifestyle
+45,7,1,1,2,Home Cooking
+60,1,1,1,1,Home Cooking
+80,1,1,1,1,Home Cooking
+45,2,0,2,2,Home Cooking
+75,3,0,2,2,Home Cooking
+60,4,2,2,2,Smart Meal Prep
+25,4,2,0,2,Flexible Lifestyle
+25,3,2,0,2,Flexible Lifestyle
+30,4,1,2,2,Smart Meal Prep
+75,7,0,1,1,Home Cooking
+65,4,1,0,0,Flexible Lifestyle
+45,2,1,2,1,Home Cooking
+10,5,0,0,2,Quick & Easy
+50,5,0,0,0,Quick & Easy
+40,0,1,0,1,Home Cooking
+90,7,1,2,1,Smart Meal Prep
+20,6,1,1,1,Quick & Easy
+10,0,1,2,1,Quick & Easy
+45,5,1,1,1,Home Cooking
+10,1,2,1,0,Quick & Easy
+20,1,2,0,2,Quick & Easy
+15,7,2,1,0,Quick & Easy
+90,2,2,0,2,Flexible Lifestyle
+20,2,1,1,0,Quick & Easy
+85,3,2,0,0,Flexible Lifestyle
+90,6,2,0,1,Flexible Lifestyle
+55,3,0,1,1,Home Cooking
+10,2,0,0,0,Quick & Easy
+15,3,0,1,1,Quick & Easy
+90,6,0,2,0,Smart Meal Prep
+40,2,1,2,2,Home Cooking
+30,1,2,0,0,Flexible Lifestyle
+35,7,0,2,1,Smart Meal Prep
+15,3,1,0,1,Quick & Easy
+30,0,2,1,2,Flexible Lifestyle
+55,7,2,1,1,Flexible Lifestyle
+90,5,0,1,1,Home Cooking
+20,6,2,2,1,Quick & Easy
+80,6,2,1,1,Flexible Lifestyle
+70,5,0,1,2,Home Cooking
+90,1,1,2,0,Home Cooking
+75,0,0,2,1,Home Cooking
+90,4,0,2,1,Smart Meal Prep
+70,4,1,0,0,Flexible Lifestyle
+35,7,0,2,0,Smart Meal Prep
+85,0,1,2,0,Home Cooking
+50,0,2,1,2,Flexible Lifestyle
+55,1,2,1,0,Flexible Lifestyle
+55,6,0,2,0,Smart Meal Prep
+30,6,0,2,2,Smart Meal Prep
+65,2,2,0,0,Flexible Lifestyle
+80,5,1,2,0,Smart Meal Prep
+70,1,1,2,0,Home Cooking
+35,7,1,1,0,Smart Meal Prep
+45,5,0,0,2,Quick & Easy
+20,6,2,1,2,Quick & Easy
+45,7,0,1,1,Home Cooking
+75,0,2,0,0,Flexible Lifestyle
+60,1,1,2,2,Home Cooking
+10,4,1,0,1,Quick & Easy
+70,1,0,1,2,Home Cooking
+25,1,2,2,2,Flexible Lifestyle
+10,6,1,0,0,Quick & Easy
+90,0,1,0,1,Home Cooking
+50,5,0,0,1,Quick & Easy
+20,6,0,1,2,Quick & Easy
+85,2,0,2,2,Home Cooking
+35,3,1,0,0,Flexible Lifestyle
+90,3,2,1,2,Flexible Lifestyle
+75,0,0,2,2,Home Cooking
+20,5,2,2,0,Quick & Easy
+10,2,0,1,2,Quick & Easy
+25,0,2,2,0,Flexible Lifestyle
+15,1,1,2,0,Quick & Easy
+75,0,2,0,2,Flexible Lifestyle
+50,2,0,2,1,Home Cooking
+70,7,0,2,2,Smart Meal Prep
+60,4,0,0,0,Flexible Lifestyle
+15,6,2,0,0,Quick & Easy
+20,7,1,2,0,Quick & Easy
+90,6,0,2,2,Smart Meal Prep
+45,4,1,1,2,Home Cooking
+70,0,0,0,1,Home Cooking
+35,7,1,0,2,Quick & Easy
+30,7,2,2,2,Smart Meal Prep
+50,2,2,1,2,Flexible Lifestyle
+30,6,0,1,2,Smart Meal Prep
+35,1,0,1,0,Home Cooking
+15,3,1,1,2,Quick & Easy
+40,6,2,0,1,Flexible Lifestyle
+45,5,0,1,0,Smart Meal Prep
+25,7,1,0,1,Quick & Easy
+45,3,2,0,0,Flexible Lifestyle
+70,2,1,2,2,Home Cooking
+50,6,1,1,2,Home Cooking
+60,3,1,2,0,Smart Meal Prep
+60,3,1,0,1,Home Cooking
+60,6,2,0,1,Flexible Lifestyle
+35,4,0,0,1,Flexible Lifestyle
+30,7,0,1,1,Smart Meal Prep
+65,1,2,2,2,Flexible Lifestyle
+45,7,0,1,0,Smart Meal Prep
+35,4,1,2,1,Smart Meal Prep
+40,3,1,2,0,Smart Meal Prep
+45,1,1,1,1,Home Cooking
+45,4,0,0,1,Home Cooking
+60,4,1,0,2,Home Cooking
+60,0,1,2,2,Home Cooking
+30,7,1,1,1,Smart Meal Prep
+80,7,1,2,0,Smart Meal Prep
+60,3,0,0,1,Home Cooking
+30,3,2,0,2,Flexible Lifestyle
+45,1,0,2,0,Home Cooking
+75,0,1,0,1,Home Cooking
+90,7,0,1,2,Home Cooking
+70,3,1,0,0,Flexible Lifestyle
+50,1,0,0,0,Home Cooking
+85,2,1,2,2,Home Cooking
+90,4,1,2,2,Smart Meal Prep
+80,6,1,1,2,Home Cooking
+80,0,2,0,1,Flexible Lifestyle
+55,4,2,0,2,Flexible Lifestyle
+35,6,0,0,2,Quick & Easy
+15,7,2,1,1,Quick & Easy
+90,7,2,1,0,Flexible Lifestyle
+40,1,1,2,0,Home Cooking
+90,1,0,2,0,Home Cooking
+70,6,0,0,0,Quick & Easy
+15,5,2,2,2,Quick & Easy
+35,3,2,0,0,Flexible Lifestyle
+30,5,0,1,2,Smart Meal Prep
+75,2,2,1,2,Flexible Lifestyle
+50,0,0,0,2,Home Cooking
+25,0,2,1,0,Flexible Lifestyle
+35,4,0,0,2,Flexible Lifestyle
+50,3,0,0,0,Flexible Lifestyle
+65,3,2,1,2,Flexible Lifestyle
+60,5,1,2,2,Smart Meal Prep
+75,6,0,2,2,Smart Meal Prep
+30,7,1,0,0,Quick & Easy
+45,1,2,1,0,Flexible Lifestyle
+70,6,0,2,1,Smart Meal Prep
+85,3,2,1,2,Flexible Lifestyle
+70,5,1,1,1,Home Cooking
+35,5,2,2,2,Smart Meal Prep
+80,2,0,1,2,Home Cooking
+60,6,0,0,1,Quick & Easy
+25,2,1,0,1,Flexible Lifestyle
+30,2,1,1,2,Home Cooking
+40,5,2,0,2,Flexible Lifestyle
+25,0,2,2,2,Flexible Lifestyle
+50,7,1,0,0,Quick & Easy
+30,3,2,0,1,Flexible Lifestyle
+15,7,2,2,2,Quick & Easy
+25,5,0,2,2,Smart Meal Prep
+60,6,2,1,1,Flexible Lifestyle
+60,5,2,2,2,Smart Meal Prep
+55,2,1,2,1,Home Cooking
+60,5,1,0,1,Quick & Easy
+15,3,1,1,1,Quick & Easy
+25,2,0,0,1,Flexible Lifestyle
+75,5,2,1,1,Flexible Lifestyle
+50,4,2,1,0,Flexible Lifestyle
+65,6,0,0,0,Quick & Easy
+80,3,1,2,0,Smart Meal Prep
+30,7,1,1,0,Smart Meal Prep
+55,4,1,2,2,Smart Meal Prep
+75,6,2,0,0,Flexible Lifestyle
+40,5,1,2,2,Smart Meal Prep
+20,3,2,2,0,Quick & Easy
+65,4,1,2,1,Smart Meal Prep
+85,2,0,1,1,Home Cooking
+45,6,0,1,1,Home Cooking
+25,5,2,1,0,Flexible Lifestyle
+15,3,2,0,0,Quick & Easy
+25,1,0,2,0,Flexible Lifestyle
+55,3,2,0,2,Flexible Lifestyle
+65,1,2,2,1,Flexible Lifestyle
+85,4,0,1,0,Smart Meal Prep
+80,4,1,1,2,Home Cooking
+65,2,1,0,1,Home Cooking
+40,4,2,2,1,Smart Meal Prep
+90,3,2,2,1,Flexible Lifestyle
+50,3,0,0,1,Home Cooking
+20,3,1,1,2,Quick & Easy
+80,3,2,0,2,Flexible Lifestyle
+40,6,2,2,2,Smart Meal Prep
+10,1,1,1,0,Quick & Easy
+75,4,2,2,2,Smart Meal Prep
+20,5,2,0,2,Quick & Easy
+15,4,2,0,0,Quick & Easy
+45,2,0,1,0,Home Cooking
+30,5,0,2,1,Smart Meal Prep
+15,2,0,1,1,Quick & Easy
+80,6,0,0,0,Quick & Easy
+40,0,2,0,1,Flexible Lifestyle
+70,5,2,1,0,Flexible Lifestyle
+90,6,0,1,2,Home Cooking
+35,7,0,0,1,Quick & Easy
+20,4,2,1,1,Quick & Easy
+40,7,0,0,2,Quick & Easy
+55,5,0,2,0,Smart Meal Prep
+65,6,1,1,0,Smart Meal Prep
+30,6,1,0,2,Quick & Easy
+65,0,0,0,0,Home Cooking
+60,1,1,0,2,Home Cooking
+55,4,2,0,1,Flexible Lifestyle
+80,2,2,2,1,Flexible Lifestyle
+20,0,1,2,1,Quick & Easy
+60,0,1,1,1,Home Cooking
+30,1,2,1,1,Flexible Lifestyle
+20,4,2,1,0,Quick & Easy
+25,0,1,1,0,Flexible Lifestyle
+65,1,1,2,0,Home Cooking
+10,7,1,0,0,Quick & Easy
+15,2,0,1,0,Quick & Easy
+70,2,0,0,0,Home Cooking
+75,6,0,2,0,Smart Meal Prep
+40,7,0,2,1,Smart Meal Prep
+35,1,1,0,2,Home Cooking
+45,7,1,0,2,Quick & Easy
+65,7,1,1,1,Home Cooking
+25,7,1,2,1,Smart Meal Prep
+15,5,0,2,0,Quick & Easy
+30,5,1,2,1,Smart Meal Prep
+10,6,0,0,2,Quick & Easy
+25,4,1,2,0,Smart Meal Prep
+20,7,1,2,2,Quick & Easy
+10,4,1,1,0,Quick & Easy
+55,3,0,0,0,Flexible Lifestyle
+80,5,1,1,0,Smart Meal Prep
+30,7,0,0,2,Quick & Easy
+50,0,1,2,1,Home Cooking
+40,5,1,2,0,Smart Meal Prep
+30,1,1,1,1,Home Cooking
+55,0,0,1,1,Home Cooking
+65,0,2,1,0,Flexible Lifestyle
+45,7,2,1,2,Flexible Lifestyle
+75,6,0,1,1,Home Cooking
+90,2,1,0,1,Home Cooking
+20,6,0,0,1,Quick & Easy
+45,2,1,0,2,Home Cooking
+55,7,2,1,2,Flexible Lifestyle
+15,7,1,2,0,Quick & Easy
+10,3,2,2,1,Quick & Easy
+40,6,0,0,0,Quick & Easy
+75,3,0,0,1,Home Cooking
+65,1,2,1,0,Flexible Lifestyle
+40,6,2,0,2,Flexible Lifestyle
+40,3,0,2,2,Home Cooking
+15,6,0,2,2,Quick & Easy
+60,6,0,1,2,Home Cooking
+50,4,0,1,2,Home Cooking
+80,0,0,2,1,Home Cooking
+80,1,0,2,0,Home Cooking
+90,7,0,0,2,Quick & Easy
+10,4,0,1,1,Quick & Easy
+80,2,0,1,1,Home Cooking
+40,1,2,2,2,Flexible Lifestyle
+55,2,1,0,0,Home Cooking
+50,3,1,2,2,Home Cooking
+80,3,0,1,1,Home Cooking
+35,3,0,1,2,Smart Meal Prep
+50,6,2,2,0,Smart Meal Prep
+80,2,1,1,0,Home Cooking
+80,5,2,2,1,Smart Meal Prep
+70,4,1,2,2,Smart Meal Prep
+70,3,1,2,0,Smart Meal Prep
+85,3,1,0,1,Home Cooking
+90,0,1,2,1,Home Cooking
+50,3,0,2,2,Home Cooking
+85,2,1,1,0,Home Cooking
+90,2,2,2,0,Flexible Lifestyle
+25,7,1,0,0,Quick & Easy
+45,1,1,1,2,Home Cooking
+35,1,0,1,1,Home Cooking
+15,6,1,2,1,Quick & Easy
+10,0,1,0,0,Quick & Easy
+20,5,1,2,0,Quick & Easy
+25,3,1,0,0,Flexible Lifestyle
+25,0,2,1,2,Flexible Lifestyle
+20,2,1,1,2,Quick & Easy
+65,3,2,0,0,Flexible Lifestyle
+85,3,1,1,0,Smart Meal Prep
+15,4,2,1,1,Quick & Easy
+80,6,2,2,0,Smart Meal Prep
+90,5,2,1,0,Flexible Lifestyle
+70,6,1,0,2,Quick & Easy
+70,5,0,0,1,Quick & Easy
+70,4,2,2,2,Smart Meal Prep
+90,5,1,1,0,Smart Meal Prep
+10,0,2,2,0,Quick & Easy
+65,6,0,1,2,Home Cooking
+70,7,2,0,0,Flexible Lifestyle
+65,3,0,0,2,Home Cooking
+80,4,0,0,2,Home Cooking
+15,0,1,1,0,Quick & Easy
+65,7,0,0,0,Quick & Easy
+55,4,2,2,2,Smart Meal Prep
+70,6,0,0,2,Quick & Easy
+10,3,1,2,2,Quick & Easy
+65,6,0,1,1,Home Cooking
+50,1,1,0,2,Home Cooking
+55,0,1,2,2,Home Cooking
+30,7,0,0,0,Quick & Easy
+85,5,1,2,0,Smart Meal Prep
+55,0,2,2,0,Flexible Lifestyle
+20,3,1,2,2,Quick & Easy
+85,5,2,1,2,Flexible Lifestyle
+35,5,0,1,2,Smart Meal Prep
+70,1,0,1,1,Home Cooking
+45,2,2,2,2,Flexible Lifestyle
+75,2,2,0,2,Flexible Lifestyle
+55,0,2,0,2,Flexible Lifestyle
+30,3,0,2,2,Smart Meal Prep
+15,0,1,2,0,Quick & Easy
+50,5,1,0,1,Quick & Easy
+50,1,0,0,2,Home Cooking
+80,7,0,0,0,Quick & Easy
+10,0,1,1,0,Quick & Easy
+25,7,2,1,1,Flexible Lifestyle
+65,5,1,0,1,Quick & Easy
+80,5,1,0,2,Quick & Easy
+65,2,2,0,1,Flexible Lifestyle
+65,0,2,2,1,Flexible Lifestyle
+25,5,1,2,1,Smart Meal Prep
+15,0,0,0,0,Quick & Easy
+85,3,0,1,2,Home Cooking
+45,2,2,2,0,Flexible Lifestyle
+20,6,2,2,0,Quick & Easy
+85,5,0,0,1,Quick & Easy
+55,5,0,2,1,Smart Meal Prep
+35,2,0,2,2,Home Cooking
+85,2,1,1,1,Home Cooking
+85,7,2,1,1,Flexible Lifestyle
+10,2,2,1,1,Quick & Easy
+90,0,0,1,1,Home Cooking
+55,4,1,1,0,Smart Meal Prep
+20,1,1,2,2,Quick & Easy
+35,0,1,0,1,Home Cooking
+80,4,1,1,1,Home Cooking
+10,3,0,0,0,Quick & Easy
+80,1,2,1,0,Flexible Lifestyle
+60,7,0,0,2,Quick & Easy
+60,1,2,1,0,Flexible Lifestyle
+30,4,0,1,0,Smart Meal Prep
+15,6,0,2,0,Quick & Easy
+80,0,1,2,0,Home Cooking
+75,5,0,2,1,Smart Meal Prep
+60,2,0,1,1,Home Cooking
+15,4,0,1,1,Quick & Easy
+25,4,1,2,2,Smart Meal Prep
+70,1,1,0,0,Home Cooking
+25,0,0,0,2,Flexible Lifestyle
+70,3,1,1,0,Smart Meal Prep
+30,6,2,0,1,Flexible Lifestyle
+85,1,0,0,0,Home Cooking
+70,5,1,2,0,Smart Meal Prep
+70,1,1,0,1,Home Cooking
+35,1,2,2,1,Flexible Lifestyle
+35,2,0,1,2,Home Cooking
+10,3,1,2,1,Quick & Easy
+45,0,1,0,0,Home Cooking
+45,4,2,0,2,Flexible Lifestyle
+35,5,2,2,0,Smart Meal Prep
+90,0,2,1,1,Flexible Lifestyle
+40,2,2,1,2,Flexible Lifestyle
+65,6,0,2,2,Smart Meal Prep
+45,5,0,1,1,Home Cooking
+65,3,2,0,2,Flexible Lifestyle
+75,7,2,1,0,Flexible Lifestyle
+60,6,0,2,1,Smart Meal Prep
+45,3,1,1,1,Home Cooking
+25,1,1,0,1,Flexible Lifestyle
+65,1,1,2,2,Home Cooking
+55,2,2,2,1,Flexible Lifestyle
+10,5,0,2,2,Quick & Easy
+30,5,2,1,1,Flexible Lifestyle
+75,6,2,2,2,Smart Meal Prep
+70,7,2,2,2,Smart Meal Prep
+90,4,2,2,1,Smart Meal Prep
+10,3,0,0,2,Quick & Easy
+55,1,1,0,2,Home Cooking
+55,3,1,2,0,Smart Meal Prep
+70,6,2,1,2,Flexible Lifestyle
+60,7,0,2,1,Smart Meal Prep
+30,3,2,2,0,Flexible Lifestyle
+10,0,0,1,0,Quick & Easy
+55,0,2,2,1,Flexible Lifestyle
+10,3,2,2,0,Quick & Easy
+75,7,1,1,1,Home Cooking
+10,4,0,0,1,Quick & Easy
+25,4,0,1,0,Smart Meal Prep
+30,5,1,2,2,Smart Meal Prep
+25,3,0,1,0,Smart Meal Prep
+15,5,0,0,1,Quick & Easy
+15,3,0,0,2,Quick & Easy
+90,7,0,0,1,Quick & Easy
+15,3,0,2,2,Quick & Easy
+45,1,2,0,0,Flexible Lifestyle
+90,2,1,0,2,Home Cooking
+40,3,2,0,1,Flexible Lifestyle
+30,0,0,2,0,Home Cooking
+40,3,2,1,1,Flexible Lifestyle
+10,2,1,1,0,Quick & Easy
+80,2,2,0,2,Flexible Lifestyle
+40,0,2,1,2,Flexible Lifestyle
+55,1,1,1,0,Home Cooking
+85,7,1,1,2,Home Cooking
+90,7,2,0,2,Flexible Lifestyle
+90,3,1,1,2,Home Cooking
+20,7,1,0,0,Quick & Easy
+25,2,2,2,0,Flexible Lifestyle
+70,2,2,0,1,Flexible Lifestyle
+25,4,0,2,0,Smart Meal Prep
+90,6,1,2,2,Smart Meal Prep
+20,0,1,0,2,Quick & Easy
+45,2,2,1,1,Flexible Lifestyle
+65,2,1,0,0,Home Cooking
+35,4,1,0,2,Flexible Lifestyle
+55,0,1,1,2,Home Cooking
+10,7,0,1,1,Quick & Easy
+65,7,1,1,2,Home Cooking
+80,0,2,2,2,Flexible Lifestyle
+70,7,0,0,0,Quick & Easy
+50,6,0,1,1,Home Cooking
+90,2,0,0,2,Home Cooking
+55,6,2,1,1,Flexible Lifestyle
+60,6,1,1,2,Home Cooking
+90,4,0,0,1,Home Cooking
+65,5,2,0,1,Flexible Lifestyle
+65,7,0,2,0,Smart Meal Prep
+25,6,2,2,1,Smart Meal Prep
+60,4,1,1,0,Smart Meal Prep
+60,0,0,1,1,Home Cooking
+70,7,1,2,2,Smart Meal Prep
+20,0,2,0,0,Quick & Easy
+30,6,1,2,1,Smart Meal Prep
+25,6,0,1,1,Smart Meal Prep
+20,5,0,0,2,Quick & Easy
+25,7,1,2,2,Smart Meal Prep
+15,2,1,2,0,Quick & Easy
+25,2,0,0,0,Flexible Lifestyle
+60,7,1,2,0,Smart Meal Prep
+75,3,0,0,2,Home Cooking
+40,5,1,0,0,Quick & Easy
+55,1,2,2,0,Flexible Lifestyle
+25,0,2,0,1,Flexible Lifestyle
+40,7,2,2,2,Smart Meal Prep
+85,7,0,1,2,Home Cooking
+20,4,1,0,1,Quick & Easy
+85,3,2,2,0,Flexible Lifestyle
+55,3,2,2,2,Flexible Lifestyle
+85,2,2,1,0,Flexible Lifestyle
+20,0,2,0,2,Quick & Easy
+75,3,2,2,2,Flexible Lifestyle
+55,0,2,0,1,Flexible Lifestyle
+65,1,0,0,2,Home Cooking
+90,3,1,1,1,Home Cooking
+55,2,1,1,1,Home Cooking
+90,1,0,1,0,Home Cooking
+25,6,1,1,2,Smart Meal Prep
+90,7,1,1,1,Home Cooking
+15,1,1,1,1,Quick & Easy
+20,0,1,0,0,Quick & Easy
+30,5,1,0,2,Quick & Easy
+50,1,2,2,1,Flexible Lifestyle
+85,6,1,1,2,Home Cooking
+70,5,0,2,0,Smart Meal Prep
+40,0,0,1,2,Home Cooking
+70,5,2,1,1,Flexible Lifestyle
+40,4,1,1,1,Home Cooking
+45,0,1,2,2,Home Cooking
+30,4,1,2,1,Smart Meal Prep
+10,4,2,1,2,Quick & Easy
+45,4,0,1,1,Home Cooking
+10,6,1,0,2,Quick & Easy
+65,5,2,0,2,Flexible Lifestyle
+50,4,1,1,0,Smart Meal Prep
+80,5,1,0,1,Quick & Easy
+15,5,2,1,2,Quick & Easy
+65,7,1,1,0,Smart Meal Prep
+85,0,1,1,0,Home Cooking
+75,0,0,0,0,Home Cooking
+45,7,1,1,0,Smart Meal Prep
+65,2,2,1,1,Flexible Lifestyle
+35,7,1,2,2,Smart Meal Prep
+80,7,0,0,1,Quick & Easy
+90,7,2,0,1,Flexible Lifestyle
+15,5,0,2,1,Quick & Easy
+85,7,1,2,1,Smart Meal Prep
+10,5,0,2,1,Quick & Easy
+20,7,2,1,1,Quick & Easy
+75,0,2,0,1,Flexible Lifestyle
+65,4,1,1,1,Home Cooking
+65,3,1,0,1,Home Cooking
+80,6,1,0,1,Quick & Easy
+70,0,2,1,2,Flexible Lifestyle
+35,4,2,2,2,Smart Meal Prep
+15,2,1,0,1,Quick & Easy
+40,7,0,2,2,Smart Meal Prep
+25,6,0,2,2,Smart Meal Prep
+75,1,0,1,1,Home Cooking
+60,3,2,2,1,Flexible Lifestyle
+55,7,0,0,2,Quick & Easy
+65,6,2,1,1,Flexible Lifestyle
+65,5,1,1,1,Home Cooking
+40,7,0,1,0,Smart Meal Prep
+75,4,0,0,1,Home Cooking
+45,4,1,1,1,Home Cooking
+45,1,1,2,0,Home Cooking
+90,3,2,0,1,Flexible Lifestyle
+75,5,2,1,0,Flexible Lifestyle
+45,2,0,0,1,Home Cooking
+60,0,0,1,2,Home Cooking
+45,6,2,0,0,Flexible Lifestyle
+85,4,2,2,1,Smart Meal Prep
+10,7,1,0,1,Quick & Easy
+10,2,1,1,1,Quick & Easy
+80,2,2,2,2,Flexible Lifestyle
+30,5,0,1,1,Smart Meal Prep
+30,0,2,2,0,Flexible Lifestyle
+40,2,2,2,2,Flexible Lifestyle
+80,5,0,1,2,Home Cooking
+50,7,0,0,1,Quick & Easy
+40,5,0,1,2,Home Cooking
+80,0,1,0,0,Home Cooking
+90,1,1,2,2,Home Cooking
+70,5,1,2,2,Smart Meal Prep
+35,2,2,2,0,Flexible Lifestyle
+70,5,1,1,2,Home Cooking
+60,1,2,2,1,Flexible Lifestyle
+20,3,2,1,0,Quick & Easy
+20,7,1,2,1,Quick & Easy
+85,7,1,0,2,Quick & Easy
+30,4,2,2,0,Smart Meal Prep
+55,7,1,0,0,Quick & Easy
+75,6,0,0,0,Quick & Easy
+30,5,2,0,2,Flexible Lifestyle
+70,4,2,0,2,Flexible Lifestyle
+70,3,0,0,2,Home Cooking
+25,6,1,2,2,Smart Meal Prep
+80,0,2,0,2,Flexible Lifestyle
+30,6,0,1,1,Smart Meal Prep
+90,0,0,1,0,Home Cooking
+75,5,1,1,0,Smart Meal Prep
+40,1,1,1,2,Home Cooking
+80,0,1,0,1,Home Cooking
+40,3,2,2,2,Flexible Lifestyle
+75,7,2,2,1,Smart Meal Prep
+10,6,2,0,1,Quick & Easy
+15,1,0,0,2,Quick & Easy
+75,2,0,1,2,Home Cooking
+25,0,0,0,1,Flexible Lifestyle
+90,1,2,1,0,Flexible Lifestyle
+20,2,2,2,0,Quick & Easy
+45,7,0,1,2,Home Cooking
+85,0,0,1,2,Home Cooking
+75,5,1,1,1,Home Cooking
+20,6,2,1,1,Quick & Easy
+65,7,2,2,1,Smart Meal Prep
+90,3,2,1,1,Flexible Lifestyle
+65,3,0,2,1,Home Cooking
+70,1,2,2,1,Flexible Lifestyle
+90,6,1,1,2,Home Cooking
+25,4,2,2,0,Smart Meal Prep
+20,2,1,0,1,Quick & Easy
+50,1,0,1,2,Home Cooking
+90,4,0,2,2,Smart Meal Prep
+10,5,1,1,0,Quick & Easy
+65,0,1,0,0,Home Cooking
+65,1,1,0,0,Home Cooking
+90,0,1,1,0,Home Cooking
+75,3,2,1,2,Flexible Lifestyle
+55,6,0,1,0,Smart Meal Prep
+50,7,0,0,2,Quick & Easy
+55,1,0,1,1,Home Cooking
+85,6,2,2,2,Smart Meal Prep
+35,7,2,1,2,Flexible Lifestyle
+45,6,0,0,2,Quick & Easy
+10,3,0,1,2,Quick & Easy
+25,2,1,2,2,Flexible Lifestyle
+15,3,2,0,2,Quick & Easy
+30,4,2,1,2,Flexible Lifestyle
+55,6,2,2,0,Smart Meal Prep
+20,4,1,0,0,Quick & Easy
+70,0,2,0,2,Flexible Lifestyle
+50,0,2,0,2,Flexible Lifestyle
+55,2,1,0,2,Home Cooking
+90,1,2,2,0,Flexible Lifestyle
+40,3,2,1,2,Flexible Lifestyle
+85,5,2,2,0,Smart Meal Prep
+15,3,0,1,0,Quick & Easy
+10,3,2,0,0,Quick & Easy
+20,2,0,0,1,Quick & Easy
+65,3,1,1,0,Smart Meal Prep
+25,2,0,2,1,Flexible Lifestyle
+80,7,2,2,0,Smart Meal Prep
+55,5,1,0,1,Quick & Easy
+50,1,0,1,1,Home Cooking
+15,7,2,1,2,Quick & Easy
+45,3,1,1,2,Home Cooking
+20,4,2,1,2,Quick & Easy
+25,3,1,2,0,Smart Meal Prep
+30,5,1,2,0,Smart Meal Prep
+90,2,2,1,2,Flexible Lifestyle
+70,3,0,2,2,Home Cooking
+90,2,2,2,1,Flexible Lifestyle
+20,0,2,1,1,Quick & Easy
+50,4,2,2,1,Smart Meal Prep
+85,0,0,2,0,Home Cooking
+40,1,1,0,2,Home Cooking
+30,5,2,0,1,Flexible Lifestyle
+55,7,1,2,2,Smart Meal Prep
+90,5,2,2,0,Smart Meal Prep
+65,2,2,1,2,Flexible Lifestyle
+70,6,2,2,0,Smart Meal Prep
+50,3,0,1,1,Home Cooking
+45,5,0,1,2,Home Cooking
+75,3,2,2,0,Flexible Lifestyle
+30,7,0,0,1,Quick & Easy
+65,5,1,0,2,Quick & Easy
+10,1,0,2,0,Quick & Easy
+50,4,1,2,0,Smart Meal Prep
+80,5,0,2,1,Smart Meal Prep
+90,0,0,1,2,Home Cooking
+15,6,2,1,2,Quick & Easy
+35,1,0,1,2,Home Cooking
+75,5,0,1,1,Home Cooking
+60,6,0,2,2,Smart Meal Prep
+75,1,2,2,1,Flexible Lifestyle
+50,3,1,1,1,Home Cooking
+15,6,0,1,0,Quick & Easy
+10,4,1,1,2,Quick & Easy
+70,6,2,2,2,Smart Meal Prep
+45,4,1,0,2,Home Cooking
+30,6,1,2,2,Smart Meal Prep
+80,1,1,0,0,Home Cooking
+25,4,2,1,1,Flexible Lifestyle
+80,3,1,2,2,Home Cooking
+70,6,2,0,0,Flexible Lifestyle
+75,0,0,1,1,Home Cooking
+90,7,1,0,2,Quick & Easy
+20,2,2,1,0,Quick & Easy
+50,0,0,2,0,Home Cooking
+50,5,1,2,1,Smart Meal Prep
+40,1,1,2,1,Home Cooking
+45,0,0,2,2,Home Cooking
+15,2,2,0,2,Quick & Easy
+35,1,1,2,2,Home Cooking
+40,0,2,2,1,Flexible Lifestyle
+85,0,2,2,2,Flexible Lifestyle
+30,1,2,1,2,Flexible Lifestyle
+50,2,2,1,1,Flexible Lifestyle
+10,4,1,2,0,Quick & Easy
+60,5,1,0,2,Quick & Easy
+60,1,2,0,0,Flexible Lifestyle
+85,2,1,0,2,Home Cooking
+80,1,0,1,1,Home Cooking
+45,6,2,0,2,Flexible Lifestyle
+25,4,2,0,1,Flexible Lifestyle
+80,2,1,0,0,Home Cooking
+80,4,2,0,0,Flexible Lifestyle
+30,1,0,2,2,Home Cooking
+60,6,0,1,0,Smart Meal Prep
+90,5,2,1,1,Flexible Lifestyle
+40,0,1,0,0,Home Cooking
+10,1,0,0,0,Quick & Easy
+90,3,1,2,0,Smart Meal Prep
+35,1,0,0,1,Home Cooking
+35,2,1,0,2,Home Cooking
+50,5,1,1,1,Home Cooking
+65,2,1,0,2,Home Cooking
+90,3,0,1,0,Smart Meal Prep
+50,5,0,2,0,Smart Meal Prep
+65,6,2,2,2,Smart Meal Prep
+30,1,0,0,2,Home Cooking
+75,4,1,0,0,Flexible Lifestyle
+20,3,1,0,1,Quick & Easy
+75,0,2,1,0,Flexible Lifestyle
+65,0,1,0,1,Home Cooking
+45,6,0,1,2,Home Cooking
+45,7,2,2,2,Smart Meal Prep
+15,1,0,1,1,Quick & Easy
+70,3,2,2,2,Flexible Lifestyle
+80,0,2,2,1,Flexible Lifestyle
+50,5,1,1,2,Home Cooking
+15,1,1,1,0,Quick & Easy
+75,2,2,0,0,Flexible Lifestyle
+35,4,1,0,1,Flexible Lifestyle
+20,1,0,1,0,Quick & Easy
+60,2,0,0,1,Home Cooking
+20,7,0,1,2,Quick & Easy
+25,4,2,0,0,Flexible Lifestyle
+75,2,2,2,2,Flexible Lifestyle
+90,6,1,2,1,Smart Meal Prep
+55,0,2,1,2,Flexible Lifestyle
+75,1,2,2,2,Flexible Lifestyle
+60,6,2,2,2,Smart Meal Prep
+35,0,1,1,0,Home Cooking
+30,3,0,0,0,Flexible Lifestyle
+90,7,0,0,0,Quick & Easy
+55,1,2,1,2,Flexible Lifestyle
+10,0,2,1,0,Quick & Easy
+60,0,0,0,1,Home Cooking
+70,1,0,0,1,Home Cooking
+50,0,1,0,1,Home Cooking
+75,5,1,1,2,Home Cooking
+60,5,1,2,1,Smart Meal Prep
+60,3,0,2,2,Home Cooking
+45,7,2,0,2,Flexible Lifestyle
+10,4,1,0,2,Quick & Easy
+65,1,0,0,0,Home Cooking
+15,2,2,2,2,Quick & Easy
+50,5,2,0,2,Flexible Lifestyle
+85,5,2,0,1,Flexible Lifestyle
+90,5,1,0,2,Quick & Easy
+90,0,0,0,1,Home Cooking
+20,6,1,0,1,Quick & Easy
+45,0,2,2,1,Flexible Lifestyle
+65,3,2,2,0,Flexible Lifestyle
+40,2,1,2,1,Home Cooking
+50,0,1,1,0,Home Cooking
+40,4,0,1,0,Smart Meal Prep
+55,1,1,2,1,Home Cooking
+10,0,1,0,1,Quick & Easy
+75,0,1,2,1,Home Cooking
+85,5,0,1,1,Home Cooking
+40,2,2,1,0,Flexible Lifestyle
+85,5,1,0,1,Quick & Easy
+45,2,2,2,1,Flexible Lifestyle
+50,6,1,0,1,Quick & Easy
+80,7,1,0,2,Quick & Easy
+50,7,2,0,1,Flexible Lifestyle
+90,5,1,0,0,Quick & Easy
+10,7,2,1,0,Quick & Easy
+10,2,2,2,0,Quick & Easy
+45,3,1,0,1,Home Cooking
+45,1,1,2,2,Home Cooking
+45,2,1,0,0,Home Cooking
+75,6,2,1,2,Flexible Lifestyle
+45,2,0,0,2,Home Cooking
+35,0,2,1,0,Flexible Lifestyle
+75,6,2,0,1,Flexible Lifestyle
+30,2,1,1,0,Home Cooking
+65,0,2,1,2,Flexible Lifestyle
+10,6,0,2,1,Quick & Easy
+65,7,2,0,2,Flexible Lifestyle
+30,0,2,2,2,Flexible Lifestyle
+50,0,0,0,1,Home Cooking
+85,1,1,1,0,Home Cooking
+75,3,1,2,1,Home Cooking
+35,7,2,0,0,Flexible Lifestyle
+70,4,1,1,2,Home Cooking
+20,6,1,1,2,Quick & Easy
+10,4,0,1,0,Quick & Easy
+35,5,2,0,2,Flexible Lifestyle
+65,4,1,2,0,Smart Meal Prep
+70,2,0,1,0,Home Cooking
+75,7,2,0,2,Flexible Lifestyle
+25,7,2,0,0,Flexible Lifestyle
+80,3,1,1,2,Home Cooking
+70,4,2,2,1,Smart Meal Prep
+75,1,0,2,0,Home Cooking
+55,1,0,0,2,Home Cooking
+35,4,2,1,2,Flexible Lifestyle
+90,6,1,0,0,Quick & Easy
+55,5,1,2,2,Smart Meal Prep
+50,2,0,1,1,Home Cooking
+25,1,2,0,2,Flexible Lifestyle
+90,7,1,1,2,Home Cooking
+90,2,2,1,0,Flexible Lifestyle
+50,1,2,2,2,Flexible Lifestyle
+85,3,1,2,0,Smart Meal Prep
+20,1,2,0,1,Quick & Easy
+15,6,2,1,0,Quick & Easy
+20,4,0,1,0,Quick & Easy
+30,0,2,1,0,Flexible Lifestyle
+50,7,2,2,1,Smart Meal Prep
+40,2,0,2,0,Home Cooking
+10,6,1,2,0,Quick & Easy
+20,7,2,2,0,Quick & Easy
+60,0,0,1,0,Home Cooking
+15,0,2,1,0,Quick & Easy
+60,1,1,1,2,Home Cooking
+60,5,0,0,1,Quick & Easy
+90,4,1,0,2,Home Cooking
+75,2,0,0,1,Home Cooking
+15,4,1,0,0,Quick & Easy
+50,7,2,2,0,Smart Meal Prep
+70,5,1,0,0,Quick & Easy
+85,2,1,2,1,Home Cooking
+35,5,2,1,1,Flexible Lifestyle
+65,7,1,2,0,Smart Meal Prep
+50,4,2,0,1,Flexible Lifestyle
+20,3,0,0,2,Quick & Easy
+10,1,2,2,1,Quick & Easy
+90,7,2,2,2,Smart Meal Prep
+20,5,2,0,0,Quick & Easy
+40,2,2,1,1,Flexible Lifestyle
+90,6,2,2,2,Smart Meal Prep
+80,5,0,0,2,Quick & Easy
+85,7,0,2,2,Smart Meal Prep
+75,3,1,1,0,Smart Meal Prep
+50,1,0,0,1,Home Cooking
+10,6,2,2,0,Quick & Easy
+60,2,1,2,1,Home Cooking
+30,3,2,1,0,Flexible Lifestyle
+80,5,0,2,2,Smart Meal Prep
+85,4,1,0,1,Home Cooking
+55,0,0,1,0,Home Cooking
+55,4,0,0,2,Home Cooking
+70,5,0,2,1,Smart Meal Prep
+35,0,1,0,0,Home Cooking
+35,1,1,2,1,Home Cooking
+80,3,2,2,0,Flexible Lifestyle
+65,3,0,0,1,Home Cooking
+30,2,1,2,2,Home Cooking
+60,4,1,0,1,Home Cooking
+85,3,2,1,0,Flexible Lifestyle
+50,6,0,2,0,Smart Meal Prep
+70,7,0,2,1,Smart Meal Prep
+10,4,2,0,2,Quick & Easy
+65,5,0,0,1,Quick & Easy
+10,6,0,1,0,Quick & Easy
+75,2,1,1,2,Home Cooking
+35,1,0,0,2,Home Cooking
+45,0,1,0,1,Home Cooking
+25,7,1,1,0,Smart Meal Prep
+55,4,2,2,1,Smart Meal Prep
+70,2,1,2,1,Home Cooking
+55,0,2,1,0,Flexible Lifestyle
+85,3,1,0,0,Flexible Lifestyle
+15,1,1,0,1,Quick & Easy
+10,5,0,1,2,Quick & Easy
+75,4,0,2,2,Smart Meal Prep
+40,0,1,1,2,Home Cooking
+45,2,1,1,0,Home Cooking
+50,1,1,1,1,Home Cooking
+20,7,2,1,2,Quick & Easy
+10,1,2,1,1,Quick & Easy
+70,0,2,2,1,Flexible Lifestyle
+75,2,1,1,0,Home Cooking
+30,0,1,0,1,Home Cooking
+60,3,0,2,0,Smart Meal Prep
+80,5,2,0,2,Flexible Lifestyle
+70,7,1,2,1,Smart Meal Prep
+20,1,1,1,1,Quick & Easy
+25,3,0,2,0,Smart Meal Prep
+40,1,1,1,0,Home Cooking
+90,2,0,1,0,Home Cooking
+85,0,2,1,1,Flexible Lifestyle
+55,4,0,2,2,Smart Meal Prep
+75,7,0,1,2,Home Cooking
+60,7,0,1,0,Smart Meal Prep
+90,1,0,0,0,Home Cooking
+65,5,0,1,1,Home Cooking
+20,0,2,1,2,Quick & Easy
+50,6,1,2,2,Smart Meal Prep
+65,5,2,0,0,Flexible Lifestyle
+20,4,1,0,2,Quick & Easy
+45,7,2,2,1,Smart Meal Prep
+85,7,2,2,1,Smart Meal Prep
+15,2,2,0,0,Quick & Easy
+55,2,1,1,0,Home Cooking
+15,0,0,1,0,Quick & Easy
+30,1,0,2,1,Home Cooking
+10,1,1,1,1,Quick & Easy
+20,1,0,1,1,Quick & Easy
+40,4,1,0,0,Flexible Lifestyle
+35,1,1,2,0,Home Cooking
+65,7,1,0,2,Quick & Easy
+30,4,0,2,1,Smart Meal Prep
+15,3,0,0,1,Quick & Easy
+25,4,1,2,1,Smart Meal Prep
+30,6,1,0,0,Quick & Easy
+55,6,2,0,2,Flexible Lifestyle
+10,6,0,2,2,Quick & Easy
+40,3,1,2,2,Home Cooking
+75,3,0,1,0,Smart Meal Prep
+60,2,1,1,0,Home Cooking
+35,1,0,2,0,Home Cooking
+45,3,0,2,2,Home Cooking
+60,5,0,2,2,Smart Meal Prep
+80,6,1,2,0,Smart Meal Prep
+25,6,1,1,0,Smart Meal Prep
+45,6,1,2,2,Smart Meal Prep
+10,7,2,0,1,Quick & Easy
+55,5,2,1,0,Flexible Lifestyle
+45,0,1,0,2,Home Cooking
+15,0,0,0,2,Quick & Easy
+85,6,2,1,1,Flexible Lifestyle
+50,5,2,2,1,Smart Meal Prep
+55,7,2,0,1,Flexible Lifestyle
+70,4,2,0,0,Flexible Lifestyle
+20,5,1,0,0,Quick & Easy
+60,7,2,1,2,Flexible Lifestyle
+15,7,0,1,2,Quick & Easy
+90,1,1,0,0,Home Cooking
+45,4,0,2,1,Smart Meal Prep
+35,0,2,1,1,Flexible Lifestyle
+55,3,2,2,0,Flexible Lifestyle
+50,6,0,1,2,Home Cooking
+75,1,1,1,0,Home Cooking
+80,5,0,0,0,Quick & Easy
+15,2,2,0,1,Quick & Easy
+25,2,2,0,2,Flexible Lifestyle
+10,5,1,0,2,Quick & Easy
+75,0,1,1,2,Home Cooking
+40,1,1,1,1,Home Cooking
+55,7,0,1,1,Home Cooking
+15,7,2,0,2,Quick & Easy
+45,2,2,1,0,Flexible Lifestyle
+55,5,1,2,1,Smart Meal Prep
+45,0,0,2,0,Home Cooking
+25,6,2,1,1,Flexible Lifestyle
+30,5,0,1,0,Smart Meal Prep
+60,0,0,2,1,Home Cooking
+25,5,1,2,0,Smart Meal Prep
+65,0,1,1,2,Home Cooking
+60,1,2,0,2,Flexible Lifestyle
+90,1,1,0,1,Home Cooking
+45,0,2,2,0,Flexible Lifestyle
+75,4,0,1,1,Home Cooking
+60,1,1,2,1,Home Cooking
+65,3,1,2,1,Home Cooking
+70,6,1,1,0,Smart Meal Prep
+60,3,2,0,2,Flexible Lifestyle
+55,4,1,1,2,Home Cooking
+65,2,0,1,1,Home Cooking
+10,1,1,0,2,Quick & Easy
+60,2,2,0,2,Flexible Lifestyle
+50,4,1,0,0,Flexible Lifestyle
+40,0,2,1,1,Flexible Lifestyle
+60,7,2,2,1,Smart Meal Prep
+10,4,2,2,2,Quick & Easy
+90,4,0,1,0,Smart Meal Prep
+80,6,1,1,0,Smart Meal Prep
+45,6,1,2,0,Smart Meal Prep
+80,3,2,1,1,Flexible Lifestyle
+30,7,0,2,2,Smart Meal Prep
+20,0,0,2,0,Quick & Easy
+50,7,2,0,0,Flexible Lifestyle
+40,4,2,0,0,Flexible Lifestyle
+10,0,2,0,0,Quick & Easy
+30,4,0,1,2,Smart Meal Prep
+70,0,0,2,1,Home Cooking
+90,7,2,0,0,Flexible Lifestyle
+55,3,1,2,2,Home Cooking
+10,1,2,2,2,Quick & Easy
+30,4,0,0,2,Flexible Lifestyle
+90,0,0,2,2,Home Cooking
+75,5,2,1,2,Flexible Lifestyle
+85,1,0,1,2,Home Cooking
+75,7,1,0,0,Quick & Easy
+70,3,0,2,0,Smart Meal Prep
+85,1,1,0,2,Home Cooking
+40,2,1,2,0,Home Cooking
+10,6,2,2,2,Quick & Easy
+30,5,1,1,0,Smart Meal Prep
+65,7,1,2,2,Smart Meal Prep
+20,2,1,2,1,Quick & Easy
+85,0,2,2,1,Flexible Lifestyle
+50,4,1,1,2,Home Cooking
+30,7,1,2,1,Smart Meal Prep
+75,3,1,0,0,Flexible Lifestyle
+10,3,2,2,2,Quick & Easy
+80,7,0,2,1,Smart Meal Prep
+90,6,1,1,1,Home Cooking
+85,1,0,0,1,Home Cooking
+90,2,0,1,2,Home Cooking
+10,6,1,1,0,Quick & Easy
+70,0,1,0,2,Home Cooking
+80,1,2,2,2,Flexible Lifestyle
+35,0,1,2,1,Home Cooking
+60,4,1,2,2,Smart Meal Prep
+25,4,2,1,2,Flexible Lifestyle
+40,1,0,2,2,Home Cooking
+90,6,2,1,0,Flexible Lifestyle
+80,2,1,0,2,Home Cooking
+25,3,1,0,1,Flexible Lifestyle
+55,6,2,2,1,Smart Meal Prep
+30,5,2,1,0,Flexible Lifestyle
+10,3,0,1,0,Quick & Easy
+70,7,1,0,0,Quick & Easy
+80,3,0,1,2,Home Cooking
+45,2,2,0,2,Flexible Lifestyle
+25,5,2,2,2,Smart Meal Prep
+85,7,0,2,1,Smart Meal Prep
+60,4,2,1,1,Flexible Lifestyle
+65,4,2,0,2,Flexible Lifestyle
+15,6,1,0,1,Quick & Easy
+20,3,1,0,2,Quick & Easy
+40,0,1,2,2,Home Cooking
+65,6,0,0,2,Quick & Easy
+25,1,0,2,2,Flexible Lifestyle
+25,7,2,2,1,Smart Meal Prep
+85,2,1,0,0,Home Cooking
+70,0,0,2,0,Home Cooking
+10,1,0,1,2,Quick & Easy
+80,4,0,0,0,Flexible Lifestyle
+30,6,2,1,2,Flexible Lifestyle
+85,1,2,1,2,Flexible Lifestyle
+35,3,0,2,1,Smart Meal Prep
+50,4,0,1,1,Home Cooking
+10,3,1,0,2,Quick & Easy
+65,7,0,1,0,Smart Meal Prep
+50,2,1,1,2,Home Cooking
+15,6,1,0,0,Quick & Easy
+30,0,0,2,1,Home Cooking
+50,2,1,2,2,Home Cooking
+50,4,0,2,1,Smart Meal Prep
+55,3,0,2,0,Smart Meal Prep
+50,5,0,2,2,Smart Meal Prep
+75,2,1,2,2,Home Cooking
+85,7,1,0,0,Quick & Easy
+50,6,2,2,2,Smart Meal Prep
+80,7,2,0,1,Flexible Lifestyle
+90,6,2,0,2,Flexible Lifestyle
+90,3,0,1,2,Home Cooking
+45,7,1,0,0,Quick & Easy
+55,0,0,0,1,Home Cooking
+35,2,0,0,2,Home Cooking
+80,4,0,2,0,Smart Meal Prep
+85,2,0,2,0,Home Cooking
+75,0,0,2,0,Home Cooking
+50,5,2,2,0,Smart Meal Prep
+20,2,0,2,1,Quick & Easy
+85,3,1,2,1,Home Cooking
+40,5,0,2,2,Smart Meal Prep
+70,1,2,0,1,Flexible Lifestyle
+30,2,2,2,2,Flexible Lifestyle
+35,2,0,0,1,Home Cooking
+50,0,1,2,2,Home Cooking
+35,6,1,2,2,Smart Meal Prep
+65,4,0,2,2,Smart Meal Prep
+10,5,2,1,2,Quick & Easy
+40,1,2,0,2,Flexible Lifestyle
+35,3,2,1,2,Flexible Lifestyle
+10,0,0,0,0,Quick & Easy
+80,3,0,0,2,Home Cooking
+85,0,2,0,2,Flexible Lifestyle
+75,4,2,1,2,Flexible Lifestyle
+80,2,0,2,2,Home Cooking
+10,6,2,0,0,Quick & Easy
+70,7,2,1,1,Flexible Lifestyle
+35,3,0,0,1,Flexible Lifestyle
+40,1,0,2,1,Home Cooking
+55,7,0,2,2,Smart Meal Prep
+35,6,2,1,0,Flexible Lifestyle
+45,3,0,1,0,Smart Meal Prep
+35,1,2,1,2,Flexible Lifestyle
+30,3,2,2,2,Flexible Lifestyle
+25,7,0,2,0,Smart Meal Prep
+85,2,2,1,1,Flexible Lifestyle
+20,6,2,0,2,Quick & Easy
+75,0,1,1,0,Home Cooking
+65,0,0,1,0,Home Cooking
+20,7,0,1,0,Quick & Easy
+85,6,1,1,1,Home Cooking
+50,7,2,0,2,Flexible Lifestyle
+25,2,1,0,2,Flexible Lifestyle
+60,5,0,1,0,Smart Meal Prep
+70,4,0,2,1,Smart Meal Prep
+70,1,2,0,2,Flexible Lifestyle
+40,1,1,0,1,Home Cooking
+55,3,2,1,2,Flexible Lifestyle
+65,5,0,1,2,Home Cooking
+85,6,0,1,0,Smart Meal Prep
+70,5,2,2,1,Smart Meal Prep
+85,2,1,1,2,Home Cooking
+50,1,1,0,0,Home Cooking
+30,2,1,1,1,Home Cooking
+90,3,1,2,2,Home Cooking
+15,2,1,2,1,Quick & Easy
+15,4,2,0,2,Quick & Easy
+15,4,1,2,2,Quick & Easy
+80,6,2,0,1,Flexible Lifestyle
+90,4,0,0,2,Home Cooking
+90,3,0,2,1,Home Cooking
+15,7,0,0,2,Quick & Easy
+35,5,1,0,2,Quick & Easy
+75,0,0,1,2,Home Cooking
+35,0,0,1,1,Home Cooking
+45,5,2,1,2,Flexible Lifestyle
+35,5,2,1,0,Flexible Lifestyle
+30,7,0,2,1,Smart Meal Prep
+75,3,1,0,2,Home Cooking
+60,6,2,1,2,Flexible Lifestyle
+60,7,0,2,2,Smart Meal Prep
+50,3,2,2,1,Flexible Lifestyle
+40,5,2,0,0,Flexible Lifestyle
+45,7,2,2,0,Smart Meal Prep
+85,0,0,1,1,Home Cooking
+50,3,2,2,0,Flexible Lifestyle
+85,3,2,2,2,Flexible Lifestyle
+15,1,2,0,0,Quick & Easy
+50,0,2,1,1,Flexible Lifestyle
+45,2,0,2,0,Home Cooking
+70,6,1,2,1,Smart Meal Prep
+70,7,2,2,0,Smart Meal Prep
+90,2,2,1,1,Flexible Lifestyle
+40,6,0,1,1,Home Cooking
+40,5,1,0,2,Quick & Easy
+65,4,0,0,1,Home Cooking
+85,4,1,1,2,Home Cooking
+85,4,1,2,0,Smart Meal Prep
+75,1,0,1,0,Home Cooking
+75,6,1,1,0,Smart Meal Prep
+85,2,0,1,0,Home Cooking
+40,6,0,0,1,Quick & Easy
+90,7,1,1,0,Smart Meal Prep
+50,7,0,2,0,Smart Meal Prep
+35,0,2,2,2,Flexible Lifestyle
+20,0,0,2,1,Quick & Easy
+25,3,1,1,1,Smart Meal Prep
+70,2,0,2,1,Home Cooking
+70,5,0,1,1,Home Cooking
+25,5,2,1,2,Flexible Lifestyle
+35,0,2,0,2,Flexible Lifestyle
+75,7,0,0,1,Quick & Easy
+55,0,1,2,0,Home Cooking
+60,0,0,2,0,Home Cooking
+20,4,2,2,0,Quick & Easy
+15,5,1,1,0,Quick & Easy
+30,4,1,1,2,Smart Meal Prep
+20,5,0,1,0,Quick & Easy
+35,3,0,1,0,Smart Meal Prep
+70,6,1,0,0,Quick & Easy
+35,2,2,2,2,Flexible Lifestyle
+70,0,2,1,0,Flexible Lifestyle
+75,7,1,2,2,Smart Meal Prep
+30,7,2,0,2,Flexible Lifestyle
+50,6,2,0,2,Flexible Lifestyle
+40,6,1,2,2,Smart Meal Prep
+20,3,2,0,0,Quick & Easy
+25,0,1,1,2,Flexible Lifestyle
+75,2,0,2,2,Home Cooking
+50,3,1,1,0,Smart Meal Prep
+70,6,2,1,0,Flexible Lifestyle
+30,1,0,0,1,Home Cooking
+50,3,1,0,0,Flexible Lifestyle
+65,2,1,2,2,Home Cooking
+25,7,1,1,1,Smart Meal Prep
+85,7,1,2,2,Smart Meal Prep
+60,4,2,2,1,Smart Meal Prep
+20,5,1,0,2,Quick & Easy
+15,6,2,2,1,Quick & Easy
+45,6,2,2,0,Smart Meal Prep
+20,7,0,1,1,Quick & Easy
